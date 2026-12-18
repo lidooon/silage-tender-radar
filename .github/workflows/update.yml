@@ -50,7 +50,7 @@ jobs:
           OWNER="${GITHUB_REPOSITORY%%/*}"
           REPO="${GITHUB_REPOSITORY##*/}"
           echo "尝试为 $OWNER/$REPO 开启 Pages（main 分支根目录）"
-          curl -sS -i -X PUT \
+          curl -sS -i -X POST \
             -H "Accept: application/vnd.github+json" \
             -H "Authorization: Bearer ${GH_TOKEN}" \
             -H "Content-Type: application/json" \
