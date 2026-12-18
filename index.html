@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="青贮机械、青贮裹包、青贮机、打捆机、打捆包膜机招标与项目信息自动聚合看板">
+  <title>青贮机械招标雷达 · 商机聚合看板</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23146b4a'/%3E%3Cpath d='M46 16c-14 1-24 7-27 18-2 8 2 14 9 14 11 0 19-14 18-32z' fill='%23b7e07a'/%3E%3Cpath d='M20 46c4-9 11-16 21-21' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="返回首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="M25 6C14 7 7 12 6 21c-.4 4 2 6 5 6 6 0 11-8 14-21Z" fill="currentColor" opacity=".9"/><path d="M9 25c3-6 8-10 15-13" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text"><strong>青贮机械招标雷达</strong><small>SILAGE MACHINERY TENDER RADAR</small></span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="#board">商机看板</a>
+      <a href="#keywords">监测范围</a>
+      <a href="#about">数据说明</a>
+      <a class="nav-gh" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse"></span> 自动采集 · 每日更新</span>
+        <h1>盯住每一条<br><em>青贮装备</em>商机</h1>
+        <p class="hero-desc">聚合政府采购、公共资源交易等公开渠道，覆盖青贮、青贮机、打捆包膜一体机、饲草牧草机械等 10 类装备与项目，把散落的招标信息收进一个看板。</p>
+        <form class="search-box" id="searchForm" role="search">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3" stroke="currentColor" stroke-width="2"/><path d="m15.6 15.6 4.4 4.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索项目名称、采购单位、设备关键词…" autocomplete="off" aria-label="搜索招标信息">
+          <button type="submit">搜索</button>
+        </form>
+        <div class="hero-hot">
+          <span>热门搜索：</span>
+          <button type="button" data-q="青贮">青贮</button>
+          <button type="button" data-q="打捆包膜">打捆包膜</button>
+          <button type="button" data-q="秸秆">秸秆</button>
+          <button type="button" data-q="饲草">饲草</button>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="数据概览">
+        <div class="panel-top">
+          <span class="panel-title">数据概览</span>
+          <span class="live-dot"><i></i> LIVE</span>
+        </div>
+        <div class="panel-main">
+          <div class="panel-number" id="statTotal">—</div>
+          <div class="panel-label">条有效商机已收录</div>
+        </div>
+        <div class="panel-grid">
+          <div><b id="statWeek">—</b><span>近 7 天新增</span></div>
+          <div><b id="statSources">—</b><span>信息来源渠道</span></div>
+        </div>
+        <div class="panel-foot">
+          <span>最近更新</span><b id="statUpdated">加载中…</b>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap keyword-section" id="keywords">
+    <div class="section-heading">
+      <div><h2>重点监测装备</h2><p>围绕以下品类持续追踪，同时覆盖同义表述与上下游设备</p></div>
+      <button type="button" class="text-btn" id="resetAll">重置筛选</button>
+    </div>
+    <div class="keyword-list" id="keywordList"></div>
+  </section>
+
+  <section class="wrap board" id="board">
+    <div class="board-layout">
+      <div class="board-main">
+        <div class="toolbar">
+          <div class="tabs" id="typeTabs" role="tablist" aria-label="信息类型筛选">
+            <button class="active" data-type="all" role="tab">全部信息</button>
+            <button data-type="招标公告" role="tab">招标公告</button>
+            <button data-type="采购意向" role="tab">采购意向</button>
+            <button data-type="中标结果" role="tab">中标结果</button>
+            <button data-type="其他" role="tab">其他</button>
+          </div>
+          <div class="toolbar-right">
+            <label class="select-wrap">
+              <select id="rangeSelect" aria-label="发布时间筛选">
+                <option value="all">全部时间</option>
+                <option value="7">近 7 天</option>
+                <option value="30">近 30 天</option>
+                <option value="90">近 90 天</option>
+              </select>
+            </label>
+            <label class="select-wrap">
+              <select id="sortSelect" aria-label="排序方式">
+                <option value="date">按发布时间</option>
+                <option value="relevance">按相关度</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="result-bar">
+          <span id="resultCount">正在加载商机…</span>
+          <button type="button" class="export-btn" id="exportBtn" title="导出当前筛选结果为 CSV">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            导出 CSV
+          </button>
+        </div>
+
+        <div class="cards" id="cardList" aria-live="polite"></div>
+        <div class="empty" id="emptyState" hidden>
+          <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="10" y="14" width="44" height="38" rx="6" stroke="currentColor" stroke-width="3"/><path d="M20 26h24M20 36h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="45" cy="46" r="9" fill="currentColor" opacity=".15"/></svg>
+          <h3>没有匹配的商机</h3>
+          <p>换个关键词或放宽时间范围试试。</p>
+          <button type="button" id="emptyReset">清除筛选条件</button>
+        </div>
+        <button type="button" class="load-more" id="loadMore" hidden>加载更多</button>
+      </div>
+
+      <aside class="sidebar">
+        <div class="side-card">
+          <h3>关于这个看板</h3>
+          <p>所有信息均来自公开渠道，由自动任务定时抓取、去重后展示。点击卡片可跳转至原始公告核对详情。</p>
+          <div class="side-note"><span></span>仅供商机线索参考，投标请以官方公告为准</div>
+        </div>
+        <div class="side-card">
+          <h3>采集渠道</h3>
+          <ul class="source-list" id="sourceList"><li>加载中…</li></ul>
+        </div>
+        <div class="side-card story-card">
+          <h3>数据字段</h3>
+          <p>标题 / 发布时间 / 信息来源 / 项目类型 / 命中关键词 / 原文链接。预算金额以原文披露为准，未披露时不作推测。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="wrap about" id="about">
+    <h2>数据说明</h2>
+    <div class="about-grid">
+      <div><b>01 · 公开采集</b><p>只采集无需登录即可查看的公开公告页面与公开检索结果，不触碰需权限的内容。</p></div>
+      <div><b>02 · 关键词过滤</b><p>标题与摘要需命中青贮、打捆、包膜、饲草等装备词族，避免无关项目混入。</p></div>
+      <div><b>03 · 自动更新</b><p>代码仓库中的定时任务每日多次运行，抓取结果去重合并后写回数据文件。</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© <span id="year"></span> 青贮机械招标雷达 · 数据来自公开渠道</span>
+    <span>自动更新 · <b id="footUpdated">—</b></span>
+  </div>
+</footer>
+
+<script src="./assets/app.js"></script>
+</body>
+</html>
