@@ -51,7 +51,10 @@ RELEVANCE_TERMS = [
     "饲料收获机", "养殖场", "牛舍", "农机设备", "农业机械", "黑白膜", "压捆机",
 ]
 
-BID_HINT = ["招标", "采购", "中标", "成交", "磋商", "询价", "意向", "公告", "项目", "比选"]
+BID_HINT = ["招标", "采购", "中标", "成交", "磋商", "询价", "意向", "公告", "项目", "比选", "招采"]
+
+# 明显不是招标公告的资讯标题，直接排除
+NOISE_TERMS = ["厂家推荐", "采购指南", "口碑好", "排行榜", "榜单", "亮相", "广交会", "专利", "完成授标", "推荐及", "品牌推荐"]
 
 PROVINCES = [
     "北京", "天津", "上海", "重庆", "河北", "山西", "辽宁", "吉林", "黑龙江", "江苏",
@@ -172,7 +175,10 @@ def match_keywords(title: str, summary: str):
     text = title + " " + summary
     if not any(term in text for term in RELEVANCE_TERMS):
         return []
-    if not any(hint in title or hint in summary for hint in BID_HINT):
+    if any(noise in title for noise in NOISE_TERMS):
+        return []
+    # 必须是标题层面明确的招标/采购/中标类信息，避免新闻资讯混入
+    if not any(hint in title for hint in BID_HINT):
         return []
     groups = [
         ("青贮机", ["青贮机", "青贮收割", "青贮玉米收获", "青贮饲料收获机"]),
@@ -340,10 +346,25 @@ def main() -> int:
                 log(f"  采集器异常 {collector.__name__}: {exc}")
             time.sleep(1.0)
 
-    existing = load_existing()
+    # 历史数据同样用新规则复核，清掉此前混入的资讯类条目
+    existing = [
+        i for i in load_existing()
+        if match_keywords(i.get("title", ""), i.get("summary", ""))
+    ]
     merged: dict[str, dict] = {}
+    seen_titles: dict[str, tuple[str, str]] = {}
     for item in existing + collected:
         key = item.get("id") or hashlib.sha1(item.get("url", "").encode()).hexdigest()[:16]
+        tkey = re.sub(r"[\s\W_]+", "", item.get("title", "")).lower()
+        if tkey in seen_titles:
+            old_key, old_source = seen_titles[tkey]
+            is_search = item.get("source") in ("Bing", "Google 新闻")
+            old_is_search = old_source in ("Bing", "Google 新闻")
+            if old_is_search and not is_search:
+                merged.pop(old_key, None)
+            else:
+                continue
+        seen_titles[tkey] = (key, item.get("source", ""))
         if key not in merged or (item.get("published") or "") > (merged[key].get("published") or ""):
             merged[key] = item
 
