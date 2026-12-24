@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:54:58+08:00",
+  "updated_at": "2026-12-24T08:52:38+08:00",
   "keywords": [
     "青贮机",
     "青贮机械",
@@ -14,6 +14,7 @@
   ],
   "sources": [
     "Bing",
+    "Google 新闻",
     "中国政府采购网",
     "临夏州公共资源交易中心",
     "全国公共资源交易平台",
@@ -23,7 +24,7 @@
     "纳雍县人民政府",
     "西藏自治区公共资源交易平台"
   ],
-  "count": 25,
+  "count": 26,
   "items": [
     {
       "id": "ccgp-pingshan-20261216",
@@ -222,6 +223,19 @@
       "summary": "预算 800 万元。分三个标段采购青（黄）贮饲料收割机 10 台、秸秆打捆机 10 台、拖拉机 10 台。",
       "budget": "800 万元",
       "project_id": "GYZC2026-016"
+    },
+    {
+      "id": "328f8ea94e18c1d2",
+      "title": "汾西新闻 | 粮饲兼用促增收 种养循环助振兴——全株玉米青贮（粮改饲）项目落地见效 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ENHQ4azlLV0xuSmx2dHdtQXlNeHdhTkpoWkhINloyeV9fT1FUV200MndmRVF1Vlprejk1T1kxNHU0MkhtME9jajNuOS1MbFJYVGM5SmRjNjBBUVFyZktZR20xbFlHQkotZWRnSGZmbjQ4bndRU0E?oc=5",
+      "source": "Google 新闻",
+      "published": "2026-09-10",
+      "region": "",
+      "type": "招标公告",
+      "keywords": [
+        "青贮"
+      ],
+      "summary": "汾西新闻 | 粮饲兼用促增收 种养循环助振兴——全株玉米青贮（粮改饲）项目落地见效 新浪财经"
     },
     {
       "id": "ccgp-xiwu-20260901",
