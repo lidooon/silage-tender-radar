@@ -2,8 +2,8 @@ name: 更新青贮装备招标商机
 
 on:
   schedule:
-    # 北京时间每天 08:00（GitHub cron 使用 UTC）
-    - cron: '0 0 * * *'
+    # 北京时间每天 08:30（GitHub cron 使用 UTC），与本地 08:00 联网补录错开
+    - cron: '30 0 * * *'
   workflow_dispatch:
 
 permissions:
