@@ -9,7 +9,7 @@ index.html                  站点首页
 assets/                     样式与前端交互（零依赖）
 data/tenders.json           商机数据，由定时任务更新
 scraper/collect.py          采集、过滤、去重与合并脚本
-.github/workflows/update.yml 定时更新工作流（北京时间每天 08:00 + 手动触发）
+.github/workflows/update.yml 定时更新工作流（北京时间每天 08:30 + 手动触发）
 .nojekyll                   保证 data/ 目录原样发布
 ```
 
@@ -43,7 +43,8 @@ python scraper/collect.py
 
 3. 进入仓库 **Settings → Pages**，Source 选择 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)`，保存。
    工作流首次运行也会尝试通过接口自动开启 Pages；若权限不足，按上面步骤手动设置一次即可。
-4. 在 **Actions** 页确认 `更新青贮装备招标商机` 工作流已启用。之后北京时间每天 08:00 自动采集一次（GitHub cron 按 UTC 计，已设为 `0 0 * * *`），也可以点 `Run workflow` 立即执行。
+4. 在 **Actions** 页确认 `更新青贮装备招标商机` 工作流已启用。之后北京时间每天 08:30 自动采集一次（GitHub cron 按 UTC 计，已设为 `30 0 * * *`），也可以点 `Run workflow` 立即执行。
+   > 另配有一条本机定时任务「青贮装备招标商机每日联网补录」，每天 08:00 用联网搜索补录国内新标并推送；两条任务错开半小时，避免同时提交。GitHub Actions 的海外节点访问中国政府采购网/公共资源交易平台常被限流，实际新标主要依靠 08:00 的联网补录通道。
 5. 访问地址：`https://你的用户名.github.io/silage-tender-radar/`
 
 ## 调整监测范围
