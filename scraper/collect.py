@@ -32,17 +32,22 @@ UA = (
     "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
 )
 
-# 检索词：覆盖用户指定的五类装备及其常见同义表述
+# 检索词：短词优先，避免多词叠加导致聚合搜索零结果
 QUERIES = [
-    "青贮机 招标",
-    "青贮机械 采购",
-    "青贮裹包 采购",
-    "打捆机 招标公告",
-    "打捆包膜一体机 采购",
-    "青贮窖 青贮饲料 项目",
-    "饲草牧草机械 采购",
-    "秸秆综合利用 设备采购",
-    "农机设备 养殖场 采购",
+    "青贮机",
+    "青贮机械",
+    "青贮裹包",
+    "青贮饲料",
+    "青贮窖",
+    "打捆机",
+    "打捆包膜",
+    "圆捆包膜",
+    "秸秆综合利用",
+    "揉丝机",
+    "饲草收获机",
+    "牧草机械",
+    "农机采购",
+    "养殖场设备",
 ]
 
 RELEVANCE_TERMS = [
@@ -108,6 +113,7 @@ def clean_text(text: str) -> str:
     text = re.sub(r"<script.*?</script>|<style.*?</style>", " ", text, flags=re.S | re.I)
     text = re.sub(r"<[^>]+>", " ", text)
     text = text.replace("&nbsp;", " ").replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
+    text = text.replace("*", "")  # 百度资讯会用 * 包裹命中词
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -228,22 +234,25 @@ def make_item(title: str, url: str, source: str, published: str, summary: str) -
 
 
 def from_rss(query: str) -> list[dict]:
-    """公开搜索结果 RSS（Bing / Google News），覆盖聚合站点收录的公告。"""
+    """公开搜索结果 RSS（Bing / Google 新闻 / 百度资讯），覆盖聚合站点收录的公告。"""
     out: list[dict] = []
     encoded = urllib.parse.quote(query)
     feeds = [
-        ("Bing", f"https://www.bing.com/news/search?q={encoded}&format=rss"),
-        ("Google 新闻", f"https://news.google.com/rss/search?q={encoded}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"),
+        ("Bing", f"https://www.bing.com/news/search?q={encoded}%20%E6%8B%9B%E6%A0%87&format=rss"),
+        ("Google 新闻", f"https://news.google.com/rss/search?q={encoded}%20%E6%8B%9B%E6%A0%87&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"),
+        ("百度资讯", f"https://news.baidu.com/ns?word={encoded}%20%E6%8B%9B%E6%A0%87&tn=newsrss&rn=50&ct=0&sr=1"),
     ]
     for name, url in feeds:
         body = fetch(url)
         if not body:
+            log(f"  {name}: 本轮不可用")
             continue
         try:
             root = ET.fromstring(body.encode("utf-8"))
-        except ET.ParseError as exc:
-            log(f"  RSS 解析失败 {name}: {exc}")
+        except ET.ParseError:
+            log(f"  {name}: 非 RSS 响应（可能触发验证页）")
             continue
+        before = len(out)
         for node in root.iter("item"):
             title = node.findtext("title", "")
             link = node.findtext("link", "")
@@ -252,8 +261,8 @@ def from_rss(query: str) -> list[dict]:
             item = make_item(title, link, name, date, desc)
             if item:
                 out.append(item)
-        log(f"  {name}: {len(out)} 条候选")
-        time.sleep(1.0)
+        log(f"  {name}: {len(out) - before} 条有效候选")
+        time.sleep(0.8)
     return out
 
 
@@ -337,14 +346,15 @@ def load_existing() -> list[dict]:
 def main() -> int:
     log("开始采集青贮装备招标信息")
     collected: list[dict] = []
-    for query in QUERIES:
+    for idx, query in enumerate(QUERIES):
         log(f"检索：{query}")
-        for collector in (from_rss, from_ccgp, from_ggzy):
+        collectors = (from_rss, from_ccgp, from_ggzy) if idx < 3 else (from_rss,)
+        for collector in collectors:
             try:
                 collected.extend(collector(query))
             except Exception as exc:  # noqa: BLE001
                 log(f"  采集器异常 {collector.__name__}: {exc}")
-            time.sleep(1.0)
+            time.sleep(0.6)
 
     # 历史数据同样用新规则复核，清掉此前混入的资讯类条目
     existing = [
@@ -358,8 +368,9 @@ def main() -> int:
         tkey = re.sub(r"[\s\W_]+", "", item.get("title", "")).lower()
         if tkey in seen_titles:
             old_key, old_source = seen_titles[tkey]
-            is_search = item.get("source") in ("Bing", "Google 新闻")
-            old_is_search = old_source in ("Bing", "Google 新闻")
+            search_sources = ("Bing", "Google 新闻", "百度资讯")
+            is_search = item.get("source") in search_sources
+            old_is_search = old_source in search_sources
             if old_is_search and not is_search:
                 merged.pop(old_key, None)
             else:
