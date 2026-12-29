@@ -264,7 +264,17 @@
     var hasReq = p.category || p.width || p.power || p.baleD || p.baleL || p.model || p.wrap || p.track || p.national4;
     box.hidden = false;
     box.className = hasReq ? 'tender-status ok' : 'tender-status';
-    if (hasReq) {
+    if (t.verification) {
+      var v = t.verification;
+      if (v.matched_models && v.matched_models.length) {
+        box.className = 'tender-status ok';
+        box.textContent = '已核对公告正文及 ' + (v.attachments_checked || 0) + ' 份附件，推荐：' +
+          v.matched_models.map(function (r) { return r.model + '（' + r.score + '%）'; }).join('、');
+      } else {
+        box.className = 'tender-status';
+        box.textContent = '已核对公告正文及 ' + (v.attachments_checked || 0) + ' 份附件：' + (v.no_match_reason || '未发现可匹配机型');
+      }
+    } else if (hasReq) {
       box.textContent = '已载入该招标，并自动识别到机型/参数；可在下方「招标原文」框核对或补充。';
     } else {
       var kw = (t.keywords || []).length ? '（归类：' + t.keywords.join('、') + '）' : '';
