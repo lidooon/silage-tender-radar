@@ -321,6 +321,9 @@
       var check = v.verified_at
         ? '✓ 核对' + (v.attachments_checked ? ' + ' + v.attachments_checked + ' 附件' : '')
         : (v.no_match_reason ? '已标注' : '未核对');
+      var statusCell = models.length
+        ? '<span class="status-badge yes">匹配</span>'
+        : '<span class="status-badge no" title="' + esc(v.no_match_reason || '未发现可匹配机型') + '">未匹配</span>';
       var modelCell = models.length
         ? models.map(function (r) { return '<span class="model-pill">' + esc(r.model) + '</span>'; }).join(' ')
         : '<span class="no-model">无</span>';
@@ -333,6 +336,7 @@
         (t.summary ? '<div style="color:var(--ink-faint);font-size:11px;margin-top:3px">' + esc(t.summary.slice(0, 70)) + '</div>' : '') + '</td>' +
         '<td class="region">' + esc(t.region || '—') + '</td>' +
         '<td class="check">' + esc(check) + '</td>' +
+        '<td class="status">' + statusCell + '</td>' +
         '<td class="models">' + modelCell + '</td>' +
         '<td class="score' + (models.length ? '' : ' none') + '">' + scoreCell + '</td>' +
         '<td class="ops"><a href="javascript:void(0)" data-detail="' + esc(t.id || '') + '">详情</a><a href="' + esc(t.url || '#') + '" target="_blank" rel="noopener noreferrer">原文 ↗</a></td>' +
@@ -369,12 +373,13 @@
       $('manualDetails').scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
     $('exportTable').addEventListener('click', function () {
-      var rows = [['发布日期', '项目名称', '地区', '核对情况', '推荐机型', '匹配度', '原文链接']];
+      var rows = [['发布日期', '项目名称', '地区', '核对情况', '匹配状态', '推荐机型', '匹配度', '原文链接']];
       tableFiltered().forEach(function (t) {
         var v = t.verification || {};
         var models = v.matched_models || [];
         rows.push([t.published || '', t.title || '', t.region || '',
           v.verified_at ? ('已核对正文+' + (v.attachments_checked || 0) + '附件') : '未核对',
+          models.length ? '匹配' : '未匹配',
           models.length ? models.map(function (r) { return r.model; }).join(' / ') : '无',
           models.length ? models[0].score + '%' : '—', t.url || '']);
       });
