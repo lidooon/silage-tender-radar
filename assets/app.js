@@ -182,6 +182,11 @@
     $('statTotal').textContent = items.length;
     $('statWeek').textContent = items.filter(function (i) { return daysAgo(i.published) <= 7; }).length;
     $('statSources').textContent = new Set(items.map(function (i) { return i.source; })).size;
+    var matched = items.filter(function (i) {
+      var r = window.TenderMatcher ? window.TenderMatcher.recommend(i) : { top: [] };
+      return r.top && r.top.length;
+    }).length;
+    $('onlyMatchedCount').textContent = '(' + matched + ')';
     var updated = data.updated_at ? data.updated_at.replace('T', ' ').slice(0, 16) : '—';
     $('statUpdated').textContent = updated;
     $('footUpdated').textContent = updated;
