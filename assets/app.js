@@ -118,15 +118,16 @@
     }).join('');
     var rec = window.TenderMatcher ? window.TenderMatcher.recommend(item) : { top: [] };
     var matchURL = './match.html?tender=' + encodeURIComponent(item.id || '');
+    var vTag = rec.verified ? '<span class="cm-verified">✓ 已核对正文/附件</span>' : '';
     var matchHTML = rec.top && rec.top.length
-      ? '<div class="card-match"><span class="cm-label">推荐机型</span>' +
+      ? '<div class="card-match"><span class="cm-label">推荐机型</span>' + vTag +
         rec.top.map(function (r) {
           return '<span class="cm-item"><b>' + escapeHTML(r.product.model) + '</b><em>' + r.score + '%</em>' +
             (r.reasons.length ? '<small>' + escapeHTML(r.reasons.slice(0, 2).join(' · ')) + '</small>' : '') + '</span>';
         }).join('') +
         '<a class="cm-more" href="' + matchURL + '">匹配详情 →</a></div>'
-      : '<div class="card-match muted"><span class="cm-label">机型匹配</span>' +
-        '<span class="cm-none">未识别到青贮/打捆具体参数，需核对原文附件</span>' +
+      : '<div class="card-match muted"><span class="cm-label">机型匹配</span>' + vTag +
+        '<span class="cm-none">' + escapeHTML(rec.reason || '未识别到青贮/打捆具体参数，需核对原文附件') + '</span>' +
         '<a class="cm-more" href="' + matchURL + '">手动匹配 →</a></div>';
     return '<article class="card">' +
       '<div class="card-top"><h3><a href="' + escapeHTML(item.url) + '" target="_blank" rel="noopener noreferrer">' + highlight(item.title, state.query) + '</a></h3>' +
