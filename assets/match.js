@@ -5,8 +5,15 @@
     harvester: '自走式青饲料收获机',
     harvester_baler: '青饲料收获圆捆打捆机',
     baler_wrapper: '圆捆打捆包膜一体机',
-    wrapper: '悬挂式圆捆包膜机'
+    wrapper: '悬挂式圆捆包膜机',
+    baler: '青贮/饲草打捆装备'
   };
+
+  function catMatch(p, target) {
+    if (!target) return true;
+    if (target === 'baler') return p.category === 'baler_wrapper' || p.category === 'harvester_baler';
+    return p.category === target;
+  }
 
   var state = { products: [], tenders: [] };
   var $ = function (id) { return document.getElementById(id); };
@@ -54,8 +61,8 @@
     if (/收获圆捆打捆|收获打捆一体/.test(text)) out.category = 'harvester_baler';
     else if (/打捆包膜一体/.test(text)) out.category = 'baler_wrapper';
     else if (/圆捆包膜机|悬挂式.*包膜/.test(text)) out.category = 'wrapper';
-    else if (/打捆机|圆捆机|压捆机|捡拾压捆/.test(text)) out.category = 'baler_wrapper';
-    else if (/青饲料收获机|青贮机|青贮收获机|饲料收获机|割台/.test(text)) out.category = 'harvester';
+    else if (/打捆机|圆捆机|压捆机|捡拾压捆/.test(text)) out.category = out.wrap ? 'baler_wrapper' : 'baler';
+    else if (/青饲料收获机|青贮机|青贮收获机|青贮收割|青贮机械|饲料收获机|割台/.test(text)) out.category = 'harvester';
 
     state.products.forEach(function (p) {
       if (text.indexOf(p.model) !== -1) out.model = p.model;
@@ -99,7 +106,7 @@
     var reasons = [], warns = [];
     var targetCat = req.effectiveCategory;
     if (targetCat) {
-      if (p.category === targetCat) {
+      if (catMatch(p, targetCat)) {
         score += 40;
         reasons.push('设备类型匹配：' + CAT[p.category]);
       } else {
@@ -212,7 +219,7 @@
     if (req.model) tags.push('指定型号 ' + req.model);
     $('detectedReq').innerHTML = tags.length
       ? '识别到的需求：' + tags.map(function (t) { return '<span class="req-tag">' + esc(t) + '</span>'; }).join('')
-      : '未设置具体条件，按全部机型展示';
+      : '未识别到具体机型/参数，当前按全部 13 款展示（基础匹配度 45%）。请填写割幅、功率等条件，或换一条含青贮/打捆关键词的招标。';
   }
 
   function renderCatalog() {
@@ -246,21 +253,37 @@
     });
   }
 
+  function loadTender(t) {
+    if (!t) return;
+    var text = (t.title || '') + '。' + (t.summary || '');
+    $('textInput').value = text;
+    $('categorySelect').value = 'auto';
+    runMatch();
+    var p = parseText(text);
+    var box = $('tenderStatus');
+    var hasReq = p.category || p.width || p.power || p.baleD || p.baleL || p.model || p.wrap || p.track || p.national4;
+    box.hidden = false;
+    box.className = hasReq ? 'tender-status ok' : 'tender-status';
+    if (hasReq) {
+      box.textContent = '已载入该招标，并自动识别到机型/参数；可在下方「招标原文」框核对或补充。';
+    } else {
+      var kw = (t.keywords || []).length ? '（归类：' + t.keywords.join('、') + '）' : '';
+      box.innerHTML = '已载入该招标' + esc(kw) + '，但标题与摘要中没有青贮机/打捆机或割幅、功率等具体参数，因此无法自动缩小机型范围。请点击看板中的「查看原文」核对附件，或在下方补充条件。';
+    }
+  }
+
   function bind() {
     $('runMatch').addEventListener('click', runMatch);
     $('resetMatch').addEventListener('click', function () {
       $('tenderSelect').value = '';
+      $('tenderStatus').hidden = true;
       $('categorySelect').value = 'auto';
       ['widthInput', 'powerInput', 'baleDInput', 'baleLInput', 'textInput'].forEach(function (id) { $(id).value = ''; });
       ['chkNational4', 'chkTrack', 'chkSelf', 'chkWrap'].forEach(function (id) { $(id).checked = false; });
       runMatch();
     });
     $('tenderSelect').addEventListener('change', function (e) {
-      var t = state.tenders[Number(e.target.value)];
-      if (!t) return;
-      $('textInput').value = (t.title || '') + '。' + (t.summary || '');
-      $('categorySelect').value = 'auto';
-      runMatch();
+      loadTender(state.tenders[Number(e.target.value)]);
     });
   }
 
@@ -281,7 +304,7 @@
         var found = state.tenders.filter(function (t) { return t.id === tid; })[0];
         if (found) {
           $('tenderSelect').value = String(state.tenders.indexOf(found));
-          $('textInput').value = (found.title || '') + '。' + (found.summary || '');
+          loadTender(found);
         }
       } else if (q) {
         $('textInput').value = q;
