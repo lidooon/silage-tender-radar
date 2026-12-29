@@ -287,6 +287,91 @@ def score_products(products: list[dict], req: dict) -> list[dict]:
     return results
 
 
+def build_match_details(info: dict, products: list[dict]) -> dict:
+    """汇总相对于公司产品库的符合/未符合参数明细。"""
+    req = info.get("requirements") or {}
+    eq = info.get("our_related") or []
+    models = info.get("matched_models") or []
+    ok, no = [], []
+
+    if eq:
+        ok.append("设备类型：" + "、".join(eq[:3]))
+    else:
+        no.append("未见青贮收获/打捆包膜类设备参数")
+
+    if req.get("width"):
+        max_w = max([p.get("cuttingWidth") or p.get("pickupWidth") or 0 for p in products])
+        if max_w >= req["width"]:
+            ok.append(f"割幅≥{req['width']:g}mm（公司最大{max_w:g}mm）")
+        else:
+            no.append(f"割幅≥{req['width']:g}mm 超出公司最大{max_w:g}mm")
+    if req.get("power"):
+        max_p = max([p.get("powerMin") or 0 for p in products])
+        if max_p >= req["power"]:
+            ok.append(f"功率≥{req['power']:g}kW（公司最高{max_p:g}kW）")
+        else:
+            no.append(f"功率≥{req['power']:g}kW 超出公司最高{max_p:g}kW")
+    if req.get("baleD"):
+        rngs = [parse_range(str(p.get("baleDiameter") or "")) for p in products]
+        if any(r and r[0] <= req["baleD"] <= r[1] for r in rngs):
+            ok.append(f"草捆直径 {req['baleD']:g}mm 可覆盖")
+        else:
+            no.append(f"草捆直径 {req['baleD']:g}mm 无对应机型")
+    if req.get("baleL"):
+        rngs = [parse_range(str(p.get("baleLength") or "")) for p in products]
+        if any(r and r[0] <= req["baleL"] <= r[1] for r in rngs):
+            ok.append(f"草捆长度 {req['baleL']:g}mm 可覆盖")
+        else:
+            no.append(f"草捆长度 {req['baleL']:g}mm 无对应机型")
+    if req.get("national4"):
+        if any("国四" in p["powerRaw"] for p in products):
+            ok.append("国四排放")
+        else:
+            no.append("国四排放")
+    if req.get("track"):
+        if any(p["track"] for p in products):
+            ok.append("履带式")
+        else:
+            no.append("履带式")
+    if req.get("self"):
+        ok.append("自走式")
+    if req.get("wrap"):
+        if any(p["category"] in ("baler_wrapper", "wrapper") for p in products):
+            ok.append("需包膜/裹包")
+        else:
+            no.append("需包膜/裹包")
+    if req.get("model"):
+        ok.append("指定型号 " + req["model"])
+
+    # 相对首选推荐机型，列出仍不满足的参数
+    if models:
+        top = models[0]
+        p = next((x for x in products if x["model"] == top.get("model") and x["version"] == top.get("version")), None)
+        if p:
+            if req.get("width"):
+                w = p.get("cuttingWidth") or p.get("pickupWidth")
+                if w is None or w < req["width"]:
+                    no.append(f"首选机型割幅 {int(w) if w else '—'}mm < 要求 {req['width']:g}mm")
+            if req.get("power") and (p.get("powerMin") is None or p["powerMin"] < req["power"]):
+                no.append(f"首选机型功率 {p['powerRaw']} < 要求 {req['power']:g}kW")
+            if req.get("effectiveCategory") and not cat_match(p["category"], req["effectiveCategory"]):
+                no.append("首选机型类别与需求不完全一致")
+            if req.get("national4") and "国四" not in p["powerRaw"]:
+                no.append("首选机型未标注国四")
+            if req.get("track") and not p["track"]:
+                no.append("首选机型非履带式")
+            if req.get("wrap") and p["category"] not in ("baler_wrapper", "wrapper"):
+                no.append("首选机型无包膜功能")
+    else:
+        why = re.sub(r"^已核对公告正文(?:及附件|及\s*\d+\s*份附件)[，：:]\s*", "", str(info.get("no_match_reason") or ""))
+        if why and why not in no:
+            no.append(why[:80])
+
+    if not info.get("page_ok"):
+        no.append("正文/附件未能自动读取")
+    return {"matched_params": ok, "unmatched_params": no}
+
+
 def verify_one(item: dict, products: list[dict]) -> dict:
     uid = item.get("id") or hashlib_sha(item.get("url", ""))
     workdir = CACHE / uid
@@ -360,6 +445,7 @@ def verify_one(item: dict, products: list[dict]) -> dict:
         "no_match_reason": reason,
         "verified_summary": "；".join(equipment[:12]) if equipment else "",
     }
+    info["match_details"] = build_match_details(info, products)
     info_path.write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
     return info
 
