@@ -115,6 +115,10 @@
 .mapping-table td.region { white-space: nowrap; color: var(--ink-soft); }
 .mapping-table td.check { white-space: nowrap; font-size: 11px; color: var(--ink-faint); }
 .mapping-table td.status { white-space: nowrap; }
+.mapping-table td.params { min-width: 150px; max-width: 230px; font-size: 11px; line-height: 1.55; }
+.param-ok { color: var(--green); }
+.param-no { color: var(--amber); }
+.param-dash { color: var(--ink-faint); }
 .status-badge { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 999px; }
 .status-badge.yes { background: var(--green-soft); color: var(--green); border: 1px solid #cfe4cd; }
 .status-badge.no { background: #f2f4f1; color: var(--ink-faint); border: 1px solid var(--line); }
