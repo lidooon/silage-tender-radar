@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="根据招标文件要求，自动匹配公司青贮装备机型">
+  <title>机型智能匹配 · 青贮机械招标雷达</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <link rel="stylesheet" href="./assets/match.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="返回首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="M25 6C14 7 7 12 6 21c-.4 4 2 6 5 6 6 0 11-8 14-21Z" fill="currentColor" opacity=".9"/><path d="M9 25c3-6 8-10 15-13" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text"><strong>青贮机械招标雷达</strong><small>SILAGE MACHINERY TENDER RADAR</small></span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="./">商机看板</a>
+      <a href="./#keywords">监测范围</a>
+      <a href="./match.html" class="nav-active">机型匹配</a>
+      <a href="./#about">数据说明</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="match-hero">
+    <div class="wrap">
+      <span class="eyebrow"><span class="pulse"></span> 公司产品库 · 13 款机型</span>
+      <h1>把招标要求填进去，<em>自动挑机型</em></h1>
+      <p>按设备类型、割幅、功率、草捆规格等条件筛选，或直接粘贴招标公告文字，系统自动识别需求并给出最匹配的公司产品与匹配理由。</p>
+    </div>
+  </section>
+
+  <section class="wrap match-layout">
+    <div class="filter-panel">
+      <div class="panel-head">
+        <h2>筛选条件</h2>
+        <button type="button" id="resetMatch" class="text-btn">重置</button>
+      </div>
+
+      <div class="field">
+        <label for="tenderSelect">从商机看板选一条招标（可选）</label>
+        <select id="tenderSelect"><option value="">— 手动填写条件 —</option></select>
+      </div>
+
+      <div class="field">
+        <label for="categorySelect">设备类型</label>
+        <select id="categorySelect">
+          <option value="auto">自动识别（按关键词/原文判断）</option>
+          <option value="harvester">自走式青饲料收获机</option>
+          <option value="harvester_baler">青饲料收获圆捆打捆机</option>
+          <option value="baler_wrapper">圆捆打捆包膜一体机</option>
+          <option value="wrapper">悬挂式圆捆包膜机</option>
+        </select>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="widthInput">割幅 / 捡拾宽度 ≥ (mm)</label>
+          <input id="widthInput" type="number" min="0" placeholder="如 2600">
+        </div>
+        <div class="field">
+          <label for="powerInput">发动机功率 ≥ (kW)</label>
+          <input id="powerInput" type="number" min="0" placeholder="如 206">
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="baleDInput">草捆直径 (mm)</label>
+          <input id="baleDInput" type="number" min="0" placeholder="如 1000">
+        </div>
+        <div class="field">
+          <label for="baleLInput">草捆长度 (mm)</label>
+          <input id="baleLInput" type="number" min="0" placeholder="如 850">
+        </div>
+      </div>
+
+      <div class="field">
+        <label>特殊要求</label>
+        <div class="check-grid">
+          <label><input type="checkbox" id="chkNational4"> 国四排放</label>
+          <label><input type="checkbox" id="chkTrack"> 履带式</label>
+          <label><input type="checkbox" id="chkSelf"> 自走式</label>
+          <label><input type="checkbox" id="chkWrap"> 需打捆包膜</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="textInput">或粘贴招标原文 / 需求描述</label>
+        <textarea id="textInput" rows="5" placeholder="例：采购自走式青饲料收获机1台，割幅不低于2.6米，国四发动机，功率≥200kW…"></textarea>
+        <small class="hint">会自动识别机型、割幅、功率、草捆规格、国四、履带等要求</small>
+      </div>
+
+      <button type="button" id="runMatch" class="primary-btn">开始智能匹配</button>
+    </div>
+
+    <div class="match-results">
+      <div class="result-head">
+        <div>
+          <h2>匹配结果</h2>
+          <p id="detectedReq" class="detected">等待输入条件…</p>
+        </div>
+        <span class="result-count" id="matchCount">—</span>
+      </div>
+      <div id="matchList" class="match-list"></div>
+      <div class="empty" id="matchEmpty" hidden>
+        <h3>没有找到合适的机型</h3>
+        <p>试试放宽割幅/功率要求，或切换设备类型。</p>
+      </div>
+
+      <details class="catalog-toggle">
+        <summary>查看全部 13 款公司机型参数一览</summary>
+        <div id="catalogTable" class="catalog-table"></div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>机型参数来自公司国四投档产品规格表</span>
+    <span>匹配结果仅供选型参考，以招标文件与公告参数为准</span>
+  </div>
+</footer>
+
+<script src="./assets/match.js"></script>
+</body>
+</html>
