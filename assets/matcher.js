@@ -128,6 +128,19 @@ window.TenderMatcher = (function () {
   }
 
   function recommend(item) {
+    if (item.verification) {
+      var v = item.verification;
+      if (v.matched_models && v.matched_models.length) {
+        var vtop = v.matched_models.map(function (r) {
+          return {
+            product: { model: r.model, name: r.name, version: r.version },
+            score: r.score, reasons: r.reasons || [], warns: []
+          };
+        });
+        return { hasReq: true, req: {}, results: [], top: vtop, verified: true };
+      }
+      return { hasReq: false, req: {}, results: [], top: [], verified: true, reason: v.no_match_reason || '' };
+    }
     var kw = (item.keywords || []).join(' ');
     var text = (item.title || '') + '。' + (item.summary || '') + ' ' + kw;
     if (/青贮机|青贮机械/.test(kw)) text += ' 青贮收割机械';
