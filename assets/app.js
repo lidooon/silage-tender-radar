@@ -125,6 +125,7 @@
         (item.buyer ? '<span>🏢 ' + escapeHTML(item.buyer) + '</span>' : '') +
         (item.project_id ? '<span>🔖 ' + escapeHTML(item.project_id) + '</span>' : '') +
         tags +
+        '<a class="card-link" href="./match.html?tender=' + encodeURIComponent(item.id || '') + '">匹配机型 ⚙</a>' +
         '<a class="card-link" href="' + escapeHTML(item.url) + '" target="_blank" rel="noopener noreferrer">查看原文 ↗</a>' +
       '</div></article>';
   }
