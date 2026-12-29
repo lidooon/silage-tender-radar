@@ -9,6 +9,7 @@ index.html                  站点首页
 assets/                     样式与前端交互（零依赖）
 data/tenders.json           商机数据，由定时任务更新
 scraper/collect.py          采集、过滤、去重与合并脚本
+scraper/enrich.py           逐条核对公告正文与 PDF/Word 附件，提取设备清单并匹配公司机型
 .github/workflows/update.yml 定时更新工作流（北京时间每天 08:30 + 手动触发）
 .nojekyll                   保证 data/ 目录原样发布
 ```
