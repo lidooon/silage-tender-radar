@@ -148,8 +148,9 @@ button { cursor: pointer; }
 .tabs button { border: 0; background: transparent; color: var(--ink-soft); font-size: 13px; padding: 7px 14px; border-radius: 7px; }
 .tabs button.active { background: #fff; color: var(--green); font-weight: 700; box-shadow: 0 2px 8px rgba(20,60,40,.08); }
 .toolbar-right { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.match-toggle { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--ink-soft); cursor: pointer; user-select: none; }
+.match-toggle { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--green); background: var(--green-soft); border: 1px solid #cfe3ca; border-radius: 8px; padding: 7px 10px; cursor: pointer; user-select: none; font-weight: 600; }
 .match-toggle input { accent-color: var(--green); }
+.match-toggle b { font-weight: 700; }
 .select-wrap select {
   border: 1px solid var(--line); background: #fff; color: var(--ink-soft);
   border-radius: 8px; padding: 8px 10px; font-size: 12px; outline: none;
