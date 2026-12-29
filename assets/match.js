@@ -15,7 +15,11 @@
     return p.category === target;
   }
 
-  var state = { products: [], tenders: [] };
+  var state = { products: [], tenders: [], activeVerification: null };
+
+  function stripNegations(text) {
+    return String(text || '').replace(/(?:不含|不包括|不涉及|未见|无青贮|无打捆|无包膜)[^。；，]{0,60}/g, ' ');
+  }
   var $ = function (id) { return document.getElementById(id); };
 
   function esc(s) {
@@ -38,7 +42,8 @@
     return num;
   }
 
-  function parseText(text) {
+  function parseText(rawText) {
+    var text = stripNegations(rawText);
     var out = { width: null, power: null, baleD: null, baleL: null, national4: false, track: false, self: false, wrap: false, category: null, model: null };
     if (!text) return out;
     var m;
@@ -231,7 +236,39 @@
     $('catalogTable').innerHTML = '<table><thead><tr><th>型号</th><th>类型</th><th>割幅/捡拾(mm)</th><th>功率(kW)</th><th>捆径(mm)</th><th>捆长(mm)</th><th>挂接</th><th>版本</th></tr></thead><tbody>' + rows + '</tbody></table>';
   }
 
+  function runVerifiedMatch(v) {
+    var eq = (v.equipment || []).filter(function (x) { return x && x.length <= 20; }).slice(0, 6);
+    var top = v.matched_models || [];
+    $('detectedReq').innerHTML = top.length
+      ? '已核对公告正文与 ' + (v.attachments_checked || 0) + ' 份附件，识别设备：' +
+        (eq.length ? eq.map(function (t) { return '<span class="req-tag">' + esc(t) + '</span>'; }).join('') : '—')
+      : '已核对公告正文与 ' + (v.attachments_checked || 0) + ' 份附件：' + esc(String(v.no_match_reason || '未发现可匹配机型').replace(/^已核对公告正文(?:及附件|及\s*\d+\s*份附件)[，：:]\s*/, ''));
+    $('matchCount').textContent = top.length ? '推荐 ' + top.length + ' / ' + state.products.length + ' 款' : '无匹配机型';
+    if (!top.length) {
+      $('matchList').innerHTML = '';
+      $('matchEmpty').hidden = false;
+      $('matchEmpty').querySelector('h3').textContent = '该公告与本公司机型不匹配';
+      $('matchEmpty').querySelector('p').textContent = (v.no_match_reason || '公告及附件中未见青贮收获/打捆包膜设备参数') + '。如需手动匹配，请修改左侧筛选条件。';
+      return;
+    }
+    var cards = top.map(function (r, i) {
+      var p = state.products.filter(function (x) { return x.model === r.model && x.version === r.version; })[0]
+        || state.products.filter(function (x) { return x.model === r.model; })[0]
+        || { name: r.name, version: r.version, categoryLabel: '', mount: '', powerType: '', specs: {} };
+      return productCard({
+        product: p, score: r.score, overspec: 0,
+        reasons: r.reasons || [], warns: []
+      }, i === 0 && r.score >= 60);
+    }).join('');
+    $('matchList').innerHTML = cards;
+    $('matchEmpty').hidden = true;
+  }
+
   function runMatch() {
+    if (state.activeVerification) {
+      runVerifiedMatch(state.activeVerification);
+      return;
+    }
     var req = collectReq();
     var results = state.products.map(function (p) { return scoreProduct(p, req); });
     results.sort(function (a, b) { return b.score - a.score || a.overspec - b.overspec; });
@@ -255,7 +292,8 @@
 
   function loadTender(t) {
     if (!t) return;
-    var text = (t.title || '') + '。' + (t.summary || '');
+    state.activeVerification = t.verification || null;
+    var text = (t.title || '') + '。' + ((t.verification && t.verification.verified_summary) || t.summary || '');
     $('textInput').value = text;
     $('categorySelect').value = 'auto';
     runMatch();
@@ -271,8 +309,9 @@
         box.textContent = '已核对公告正文及 ' + (v.attachments_checked || 0) + ' 份附件，推荐：' +
           v.matched_models.map(function (r) { return r.model + '（' + r.score + '%）'; }).join('、');
       } else {
+        var why = String(v.no_match_reason || '未发现可匹配机型').replace(/^已核对公告正文(?:及附件|及\s*\d+\s*份附件)[，：:]\s*/, '');
         box.className = 'tender-status';
-        box.textContent = '已核对公告正文及 ' + (v.attachments_checked || 0) + ' 份附件：' + (v.no_match_reason || '未发现可匹配机型');
+        box.textContent = '已核对公告正文及 ' + (v.attachments_checked || 0) + ' 份附件：' + why;
       }
     } else if (hasReq) {
       box.textContent = '已载入该招标，并自动识别到机型/参数；可在下方「招标原文」框核对或补充。';
@@ -283,8 +322,14 @@
   }
 
   function bind() {
-    $('runMatch').addEventListener('click', runMatch);
+    $('runMatch').addEventListener('click', function () { state.activeVerification = null; runMatch(); });
+    ['categorySelect', 'widthInput', 'powerInput', 'baleDInput', 'baleLInput', 'textInput',
+     'chkNational4', 'chkTrack', 'chkSelf', 'chkWrap'].forEach(function (id) {
+      $(id).addEventListener('input', function () { state.activeVerification = null; });
+      $(id).addEventListener('change', function () { state.activeVerification = null; });
+    });
     $('resetMatch').addEventListener('click', function () {
+      state.activeVerification = null;
       $('tenderSelect').value = '';
       $('tenderStatus').hidden = true;
       $('categorySelect').value = 'auto';
