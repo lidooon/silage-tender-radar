@@ -15,7 +15,7 @@
   ];
 
   var PAGE_SIZE = 8;
-  var state = { query: '', type: 'all', range: 'all', sort: 'date', keyword: '', page: 1, items: [], all: [] };
+  var state = { query: '', type: 'all', range: 'all', sort: 'date', keyword: '', onlyMatched: false, page: 1, items: [], all: [] };
 
   var $ = function (id) { return document.getElementById(id); };
 
@@ -87,6 +87,10 @@
       }
       if (state.range !== 'all' && daysAgo(item.published) > Number(state.range)) return false;
       if (state.keyword && !matchesKeyword(item, state.keyword)) return false;
+      if (state.onlyMatched) {
+        var rec = window.TenderMatcher ? window.TenderMatcher.recommend(item) : { top: [] };
+        if (!rec.top || !rec.top.length) return false;
+      }
       if (q) {
         var hay = [item.title, item.summary, item.source, item.region, (item.keywords || []).join(' ')].join(' ').toLowerCase();
         if (hay.indexOf(q) === -1) return false;
@@ -112,10 +116,23 @@
     var tags = (item.keywords || []).map(function (k) {
       return '<span class="tag">' + escapeHTML(k) + '</span>';
     }).join('');
+    var rec = window.TenderMatcher ? window.TenderMatcher.recommend(item) : { top: [] };
+    var matchURL = './match.html?tender=' + encodeURIComponent(item.id || '');
+    var matchHTML = rec.top && rec.top.length
+      ? '<div class="card-match"><span class="cm-label">推荐机型</span>' +
+        rec.top.map(function (r) {
+          return '<span class="cm-item"><b>' + escapeHTML(r.product.model) + '</b><em>' + r.score + '%</em>' +
+            (r.reasons.length ? '<small>' + escapeHTML(r.reasons.slice(0, 2).join(' · ')) + '</small>' : '') + '</span>';
+        }).join('') +
+        '<a class="cm-more" href="' + matchURL + '">匹配详情 →</a></div>'
+      : '<div class="card-match muted"><span class="cm-label">机型匹配</span>' +
+        '<span class="cm-none">未识别到青贮/打捆具体参数，需核对原文附件</span>' +
+        '<a class="cm-more" href="' + matchURL + '">手动匹配 →</a></div>';
     return '<article class="card">' +
       '<div class="card-top"><h3><a href="' + escapeHTML(item.url) + '" target="_blank" rel="noopener noreferrer">' + highlight(item.title, state.query) + '</a></h3>' +
       '<span class="badge' + badgeClass(item.type) + '">' + escapeHTML(item.type || '其他') + '</span></div>' +
       (item.summary ? '<p class="card-summary">' + escapeHTML(item.summary) + '</p>' : '') +
+      matchHTML +
       '<div class="card-meta">' +
         '<span>📅 ' + formatDate(item.published) + ' · ' + relativeTime(item.published) + '</span>' +
         '<span>🏛 ' + escapeHTML(item.source || '公开渠道') + '</span>' +
@@ -125,7 +142,6 @@
         (item.buyer ? '<span>🏢 ' + escapeHTML(item.buyer) + '</span>' : '') +
         (item.project_id ? '<span>🔖 ' + escapeHTML(item.project_id) + '</span>' : '') +
         tags +
-        '<a class="card-link" href="./match.html?tender=' + encodeURIComponent(item.id || '') + '">匹配机型 ⚙</a>' +
         '<a class="card-link" href="' + escapeHTML(item.url) + '" target="_blank" rel="noopener noreferrer">查看原文 ↗</a>' +
       '</div></article>';
   }
@@ -220,11 +236,12 @@
     });
     $('rangeSelect').addEventListener('change', function (e) { state.range = e.target.value; state.page = 1; render(); });
     $('sortSelect').addEventListener('change', function (e) { state.sort = e.target.value; state.page = 1; render(); });
+    $('onlyMatched').addEventListener('change', function (e) { state.onlyMatched = e.target.checked; state.page = 1; render(); });
     $('loadMore').addEventListener('click', function () { state.page += 1; render(); });
     $('exportBtn').addEventListener('click', exportCSV);
     function reset() {
-      state.query = ''; state.type = 'all'; state.range = 'all'; state.keyword = ''; state.page = 1;
-      $('searchInput').value = ''; $('rangeSelect').value = 'all'; $('sortSelect').value = 'date';
+      state.query = ''; state.type = 'all'; state.range = 'all'; state.keyword = ''; state.onlyMatched = false; state.page = 1;
+      $('searchInput').value = ''; $('rangeSelect').value = 'all'; $('sortSelect').value = 'date'; $('onlyMatched').checked = false;
       document.querySelectorAll('#typeTabs button').forEach(function (b, i) { b.classList.toggle('active', i === 0); });
       render();
     }
@@ -233,9 +250,13 @@
   }
 
   function load() {
-    fetch('./data/tenders.json?t=' + Date.now(), { cache: 'no-store' })
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(function (data) {
+    Promise.all([
+      fetch('./data/tenders.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+      fetch('./data/products.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).catch(function () { return { products: [] }; })
+    ])
+      .then(function (res) {
+        var data = res[0];
+        if (window.TenderMatcher) window.TenderMatcher.init(res[1].products || []);
         state.all = Array.isArray(data.items) ? data.items : [];
         renderKeywords(state.all);
         renderStats(data, state.all);
