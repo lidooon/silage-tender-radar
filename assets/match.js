@@ -1,0 +1,296 @@
+(function () {
+  'use strict';
+
+  var CAT = {
+    harvester: '自走式青饲料收获机',
+    harvester_baler: '青饲料收获圆捆打捆机',
+    baler_wrapper: '圆捆打捆包膜一体机',
+    wrapper: '悬挂式圆捆包膜机'
+  };
+
+  var state = { products: [], tenders: [] };
+  var $ = function (id) { return document.getElementById(id); };
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function parseRange(value) {
+    if (!value) return null;
+    var m = String(value).match(/(\d+(?:\.\d+)?)\s*[～~至-]\s*(\d+(?:\.\d+)?)/);
+    if (m) return [parseFloat(m[1]), parseFloat(m[2])];
+    var n = String(value).match(/(\d+(?:\.\d+)?)/);
+    return n ? [parseFloat(n[1]), parseFloat(n[1])] : null;
+  }
+
+  function toMM(num, unit) {
+    if (unit === '米' || unit === 'm') return num < 20 ? num * 1000 : num;
+    if (!unit && num < 10) return num * 1000;
+    return num;
+  }
+
+  function parseText(text) {
+    var out = { width: null, power: null, baleD: null, baleL: null, national4: false, track: false, self: false, wrap: false, category: null, model: null };
+    if (!text) return out;
+    var m;
+    m = text.match(/(?:割幅|幅宽|捡拾宽度)[^\d]{0,8}(\d+(?:\.\d+)?)\s*(mm|毫米|米|m)?/i);
+    if (m) out.width = toMM(parseFloat(m[1]), m[2]);
+    m = text.match(/(?:发动机[^\d]{0,6})?(?:额定)?功率[^\d]{0,8}(\d+(?:\.\d+)?)\s*(kw|千瓦|马力|ps)?/i);
+    if (m) {
+      var p = parseFloat(m[1]);
+      out.power = (m[2] === '马力' || m[2] === 'ps') ? Math.round(p * 0.735) : p;
+    }
+    m = text.match(/(?:草捆直径|圆捆直径|捆径)[^\d]{0,8}(\d+(?:\.\d+)?)\s*(mm|毫米)?/i);
+    if (m) out.baleD = parseFloat(m[1]);
+    m = text.match(/(?:草捆长度|捆长)[^\d]{0,8}(\d+(?:\.\d+)?)\s*(mm|毫米)?/i);
+    if (m) out.baleL = parseFloat(m[1]);
+    out.national4 = /国四|国4/.test(text);
+    out.track = /履带/.test(text);
+    out.self = /自走式/.test(text);
+    out.wrap = /包膜|裹包/.test(text);
+
+    if (/收获圆捆打捆|收获打捆一体/.test(text)) out.category = 'harvester_baler';
+    else if (/打捆包膜一体/.test(text)) out.category = 'baler_wrapper';
+    else if (/圆捆包膜机|悬挂式.*包膜/.test(text)) out.category = 'wrapper';
+    else if (/打捆机|圆捆机|压捆机|捡拾压捆/.test(text)) out.category = 'baler_wrapper';
+    else if (/青饲料收获机|青贮机|青贮收获机|饲料收获机|割台/.test(text)) out.category = 'harvester';
+
+    state.products.forEach(function (p) {
+      if (text.indexOf(p.model) !== -1) out.model = p.model;
+    });
+    return out;
+  }
+
+  function collectReq() {
+    var text = $('textInput').value.trim();
+    var parsed = parseText(text);
+    var req = {
+      text: text,
+      category: $('categorySelect').value,
+      inferred: parsed.category,
+      width: $('widthInput').value ? parseFloat($('widthInput').value) : parsed.width,
+      power: $('powerInput').value ? parseFloat($('powerInput').value) : parsed.power,
+      baleD: $('baleDInput').value ? parseFloat($('baleDInput').value) : parsed.baleD,
+      baleL: $('baleLInput').value ? parseFloat($('baleLInput').value) : parsed.baleL,
+      national4: $('chkNational4').checked || parsed.national4,
+      track: $('chkTrack').checked || parsed.track,
+      self: $('chkSelf').checked || parsed.self,
+      wrap: $('chkWrap').checked || parsed.wrap,
+      model: parsed.model
+    };
+    req.effectiveCategory = req.category === 'auto' ? req.inferred : req.category;
+    return req;
+  }
+
+  function checkRange(range, target, label, reasons, warns) {
+    if (!range || !target) return 0;
+    if (target >= range[0] && target <= range[1]) {
+      reasons.push(label + ' ' + range[0] + (range[1] !== range[0] ? '～' + range[1] : '') + 'mm 覆盖要求 ' + target + 'mm');
+      return 12;
+    }
+    warns.push(label + ' ' + range[0] + (range[1] !== range[0] ? '～' + range[1] : '') + 'mm 与要求 ' + target + 'mm 不符');
+    return -14;
+  }
+
+  function scoreProduct(p, req) {
+    var score = 20;
+    var reasons = [], warns = [];
+    var targetCat = req.effectiveCategory;
+    if (targetCat) {
+      if (p.category === targetCat) {
+        score += 40;
+        reasons.push('设备类型匹配：' + CAT[p.category]);
+      } else {
+        score -= 20;
+        warns.push('设备类型为「' + CAT[p.category] + '」，与识别需求「' + CAT[targetCat] + '」不一致');
+      }
+    } else {
+      score += 25;
+    }
+
+    if (req.width) {
+      var w = p.cuttingWidth || p.pickupWidth;
+      if (w) {
+        if (w >= req.width) { score += 20; reasons.push('割幅/捡拾宽度 ' + w + 'mm ≥ 要求 ' + req.width + 'mm'); }
+        else { score -= 25; warns.push('割幅/捡拾宽度 ' + w + 'mm 低于要求 ' + req.width + 'mm'); }
+      } else {
+        score -= 12;
+        warns.push('非收获类机型，无割幅参数');
+      }
+    }
+
+    if (req.power) {
+      if (p.powerMin != null) {
+        if (p.powerMin >= req.power) { score += 18; reasons.push('功率 ' + p.powerRaw + ' ≥ 要求 ' + req.power + 'kW'); }
+        else { score -= 22; warns.push('功率 ' + p.powerRaw + ' 低于要求 ' + req.power + 'kW'); }
+      } else {
+        score -= 10;
+        warns.push('规格表未列额定功率');
+      }
+    }
+
+    if (req.baleD) score += checkRange(parseRange(p.baleDiameter), req.baleD, '草捆直径', reasons, warns);
+    if (req.baleL) score += checkRange(parseRange(p.baleLength), req.baleL, '草捆长度', reasons, warns);
+
+    if (req.national4) {
+      if (p.powerRaw && p.powerRaw.indexOf('国四') !== -1) { score += 8; reasons.push('符合国四排放'); }
+      else warns.push('规格表未标注国四');
+    }
+    if (req.track) {
+      if (p.track) { score += 8; reasons.push('履带式行走机构'); }
+      else warns.push('非履带式');
+    }
+    if (req.self) {
+      if (p.mount.indexOf('自走') !== -1 || p.category === 'harvester_baler') { score += 8; reasons.push('自走式'); }
+      else warns.push('非自走式');
+    }
+    if (req.wrap) {
+      if (p.category === 'baler_wrapper' || p.category === 'wrapper') { score += 8; reasons.push('具备包膜/裹包功能'); }
+      else warns.push('不具备包膜功能');
+    }
+    if (req.model && req.model === p.model) {
+      score += 60;
+      reasons.push('招标原文直接点名型号 ' + p.model);
+    }
+    var overspec = 0;
+    if (req.width) {
+      var w0 = p.cuttingWidth || p.pickupWidth;
+      if (w0 && w0 >= req.width) overspec += (w0 - req.width) / 100;
+    }
+    if (req.power && p.powerMin != null && p.powerMin >= req.power) overspec += (p.powerMin - req.power) / 10;
+    score = Math.max(0, Math.min(100, Math.round(score)));
+    return { product: p, score: score, overspec: overspec, reasons: reasons, warns: warns };
+  }
+
+  function productCard(result, isBest) {
+    var p = result.product;
+    var cls = result.score >= 75 ? '' : (result.score >= 45 ? ' mid' : ' low');
+    var pills = [];
+    if (p.cuttingWidth) pills.push('割幅 ' + p.cuttingWidth + 'mm');
+    if (p.pickupWidth) pills.push('捡拾宽度 ' + p.pickupWidth + 'mm');
+    if (p.powerRaw && p.powerRaw !== '/') pills.push('功率 ' + p.powerRaw + 'kW');
+    if (p.baleDiameter) pills.push('草捆直径 ' + p.baleDiameter + 'mm');
+    if (p.baleLength) pills.push('草捆长度 ' + p.baleLength + 'mm');
+    if (p.feedWidth) pills.push('喂入口 ' + p.feedWidth + 'mm');
+    if (p.track) pills.push('履带式');
+    if (p.chopLength && p.chopLength !== '/') pills.push('切段长度 ' + p.chopLength + 'mm');
+
+    var specRows = Object.keys(p.specs).map(function (k) {
+      var v = p.specs[k];
+      return v && v !== '/' ? '<tr><td>' + esc(k) + '</td><td>' + esc(v) + '</td></tr>' : '';
+    }).join('');
+
+    var list = result.reasons.map(function (r) { return '<li class="ok">' + esc(r) + '</li>'; })
+      .concat(result.warns.map(function (w) { return '<li class="warn">' + esc(w) + '</li>'; })).join('');
+
+    return '<article class="product-card' + (isBest ? ' best' : '') + '">' +
+      '<div class="product-top"><div>' +
+      (isBest ? '<span class="best-flag">首选推荐</span>' : '') +
+      '<div class="product-title"><h3>' + esc(p.name) + '</h3><span class="version">' + esc(p.version) + '</span></div>' +
+      '<div class="product-cat">' + esc(p.categoryLabel) + ' · ' + esc(p.mount) + ' · ' + esc(p.powerType) + '</div></div>' +
+      '<div class="score-box"><div class="score-num' + cls + '">' + result.score + '%</div><div class="score-label">匹配度</div>' +
+      '<div class="score-bar"><i class="' + cls.trim() + '" style="width:' + result.score + '%"></i></div></div></div>' +
+      '<div class="spec-pills">' + pills.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' +
+      (list ? '<ul class="reasons">' + list + '</ul>' : '') +
+      '<details class="spec-details"><summary>展开完整产品参数（' + Object.keys(p.specs).length + ' 项）</summary>' +
+      '<table>' + specRows + '</table></details></article>';
+  }
+
+  function renderDetected(req) {
+    var tags = [];
+    if (req.effectiveCategory) tags.push(CAT[req.effectiveCategory]);
+    if (req.width) tags.push('割幅 ≥' + req.width + 'mm');
+    if (req.power) tags.push('功率 ≥' + req.power + 'kW');
+    if (req.baleD) tags.push('草捆直径 ' + req.baleD + 'mm');
+    if (req.baleL) tags.push('草捆长度 ' + req.baleL + 'mm');
+    if (req.national4) tags.push('国四');
+    if (req.track) tags.push('履带式');
+    if (req.self) tags.push('自走式');
+    if (req.wrap) tags.push('需包膜');
+    if (req.model) tags.push('指定型号 ' + req.model);
+    $('detectedReq').innerHTML = tags.length
+      ? '识别到的需求：' + tags.map(function (t) { return '<span class="req-tag">' + esc(t) + '</span>'; }).join('')
+      : '未设置具体条件，按全部机型展示';
+  }
+
+  function renderCatalog() {
+    var rows = state.products.map(function (p) {
+      return '<tr><td><b>' + esc(p.model) + '</b></td><td>' + esc(p.categoryLabel) + '</td><td>' +
+        (p.cuttingWidth || p.pickupWidth || '—') + '</td><td>' + esc(p.powerRaw) + '</td><td>' +
+        esc(p.baleDiameter || '—') + '</td><td>' + esc(p.baleLength || '—') + '</td><td>' + esc(p.mount) + '</td><td>' + esc(p.version) + '</td></tr>';
+    }).join('');
+    $('catalogTable').innerHTML = '<table><thead><tr><th>型号</th><th>类型</th><th>割幅/捡拾(mm)</th><th>功率(kW)</th><th>捆径(mm)</th><th>捆长(mm)</th><th>挂接</th><th>版本</th></tr></thead><tbody>' + rows + '</tbody></table>';
+  }
+
+  function runMatch() {
+    var req = collectReq();
+    var results = state.products.map(function (p) { return scoreProduct(p, req); });
+    results.sort(function (a, b) { return b.score - a.score || a.overspec - b.overspec; });
+    renderDetected(req);
+    var shown = results.filter(function (r) { return r.score >= 30; });
+    if (!shown.length) shown = results.slice(0, 3);
+    $('matchCount').textContent = '推荐 ' + shown.length + ' / ' + state.products.length + ' 款';
+    $('matchList').innerHTML = shown.map(function (r, i) { return productCard(r, i === 0 && r.score >= 60); }).join('');
+    $('matchEmpty').hidden = shown.length !== 0;
+  }
+
+  function populateTenders() {
+    var sel = $('tenderSelect');
+    state.tenders.forEach(function (t, idx) {
+      var opt = document.createElement('option');
+      opt.value = idx;
+      opt.textContent = (t.published || '') + ' · ' + (t.title || '').slice(0, 48);
+      sel.appendChild(opt);
+    });
+  }
+
+  function bind() {
+    $('runMatch').addEventListener('click', runMatch);
+    $('resetMatch').addEventListener('click', function () {
+      $('tenderSelect').value = '';
+      $('categorySelect').value = 'auto';
+      ['widthInput', 'powerInput', 'baleDInput', 'baleLInput', 'textInput'].forEach(function (id) { $(id).value = ''; });
+      ['chkNational4', 'chkTrack', 'chkSelf', 'chkWrap'].forEach(function (id) { $(id).checked = false; });
+      runMatch();
+    });
+    $('tenderSelect').addEventListener('change', function (e) {
+      var t = state.tenders[Number(e.target.value)];
+      if (!t) return;
+      $('textInput').value = (t.title || '') + '。' + (t.summary || '');
+      $('categorySelect').value = 'auto';
+      runMatch();
+    });
+  }
+
+  function load() {
+    Promise.all([
+      fetch('./data/products.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }),
+      fetch('./data/tenders.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).catch(function () { return { items: [] }; })
+    ]).then(function (res) {
+      state.products = res[0].products || [];
+      state.tenders = res[1].items || [];
+      renderCatalog();
+      populateTenders();
+      bind();
+      var params = new URLSearchParams(window.location.search);
+      var tid = params.get('tender');
+      var q = params.get('q');
+      if (tid) {
+        var found = state.tenders.filter(function (t) { return t.id === tid; })[0];
+        if (found) {
+          $('tenderSelect').value = String(state.tenders.indexOf(found));
+          $('textInput').value = (found.title || '') + '。' + (found.summary || '');
+        }
+      } else if (q) {
+        $('textInput').value = q;
+      }
+      runMatch();
+    }).catch(function (err) {
+      $('matchList').innerHTML = '<div class="empty"><h3>产品库加载失败</h3><p>' + esc(err.message) + '</p></div>';
+    });
+  }
+
+  load();
+})();
