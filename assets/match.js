@@ -15,7 +15,8 @@
     return p.category === target;
   }
 
-  var state = { products: [], tenders: [], activeVerification: null };
+  var state = { products: [], tenders: [], activeVerification: null, tableFilter: 'all', tableQuery: '', tablePage: 1 };
+  var TABLE_PAGE_SIZE = 30;
 
   function stripNegations(text) {
     return String(text || '').replace(/(?:不含|不包括|不涉及|未见|无青贮|无打捆|无包膜)[^。；，]{0,60}/g, ' ');
@@ -290,6 +291,105 @@
     });
   }
 
+  function tableFiltered() {
+    var q = state.tableQuery.trim().toLowerCase();
+    return state.tenders.filter(function (t) {
+      var v = t.verification;
+      var has = v && v.matched_models && v.matched_models.length;
+      if (state.tableFilter === 'matched' && !has) return false;
+      if (state.tableFilter === 'none' && has) return false;
+      if (q) {
+        var hay = [t.title, t.region, t.source, t.summary,
+          (v && v.equipment || []).join(' '),
+          (has ? v.matched_models.map(function (r) { return r.model; }).join(' ') : '')].join(' ').toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderTable() {
+    var all = state.tenders;
+    var verified = all.filter(function (t) { return !!t.verification; }).length;
+    var matched = all.filter(function (t) { return t.verification && t.verification.matched_models && t.verification.matched_models.length; }).length;
+    var list = tableFiltered();
+    $('tableSummary').textContent = '共 ' + all.length + ' 条公告 · 已核对正文/附件 ' + verified + ' 条 · 有推荐机型 ' + matched + ' 条 · 无匹配 ' + (all.length - matched) + ' 条 · 当前显示 ' + list.length + ' 条';
+    var shown = list.slice(0, state.tablePage * TABLE_PAGE_SIZE);
+    $('mappingBody').innerHTML = shown.map(function (t) {
+      var v = t.verification || {};
+      var models = v.matched_models || [];
+      var check = v.verified_at
+        ? '✓ 核对' + (v.attachments_checked ? ' + ' + v.attachments_checked + ' 附件' : '')
+        : (v.no_match_reason ? '已标注' : '未核对');
+      var modelCell = models.length
+        ? models.map(function (r) { return '<span class="model-pill">' + esc(r.model) + '</span>'; }).join(' ')
+        : '<span class="no-model">无</span>';
+      var scoreCell = models.length
+        ? models[0].score + '%' + (models.length > 1 ? ' / ' + models[1].score + '%' : '')
+        : '—';
+      return '<tr>' +
+        '<td class="date">' + esc(t.published || '—') + '</td>' +
+        '<td class="proj"><a href="' + esc(t.url || '#') + '" target="_blank" rel="noopener noreferrer">' + esc(t.title || '') + '</a>' +
+        (t.summary ? '<div style="color:var(--ink-faint);font-size:11px;margin-top:3px">' + esc(t.summary.slice(0, 70)) + '</div>' : '') + '</td>' +
+        '<td class="region">' + esc(t.region || '—') + '</td>' +
+        '<td class="check">' + esc(check) + '</td>' +
+        '<td class="models">' + modelCell + '</td>' +
+        '<td class="score' + (models.length ? '' : ' none') + '">' + scoreCell + '</td>' +
+        '<td class="ops"><a href="javascript:void(0)" data-detail="' + esc(t.id || '') + '">详情</a><a href="' + esc(t.url || '#') + '" target="_blank" rel="noopener noreferrer">原文 ↗</a></td>' +
+        '</tr>';
+    }).join('');
+    $('tableMore').hidden = shown.length >= list.length;
+    $('tableMore').textContent = '加载更多（剩余 ' + (list.length - shown.length) + ' 条）';
+  }
+
+  function bindTable() {
+    $('tableTabs').addEventListener('click', function (e) {
+      var btn = e.target.closest('button[data-filter]');
+      if (!btn) return;
+      state.tableFilter = btn.dataset.filter;
+      state.tablePage = 1;
+      document.querySelectorAll('#tableTabs button').forEach(function (b) { b.classList.toggle('active', b === btn); });
+      renderTable();
+    });
+    $('tableSearch').addEventListener('input', function (e) {
+      state.tableQuery = e.target.value;
+      state.tablePage = 1;
+      renderTable();
+    });
+    $('tableMore').addEventListener('click', function () { state.tablePage += 1; renderTable(); });
+    $('mappingBody').addEventListener('click', function (e) {
+      var a = e.target.closest('a[data-detail]');
+      if (!a) return;
+      var id = a.getAttribute('data-detail');
+      var t = state.tenders.filter(function (x) { return x.id === id; })[0];
+      if (!t) return;
+      $('manualDetails').open = true;
+      $('tenderSelect').value = String(state.tenders.indexOf(t));
+      loadTender(t);
+      $('manualDetails').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    $('exportTable').addEventListener('click', function () {
+      var rows = [['发布日期', '项目名称', '地区', '核对情况', '推荐机型', '匹配度', '原文链接']];
+      tableFiltered().forEach(function (t) {
+        var v = t.verification || {};
+        var models = v.matched_models || [];
+        rows.push([t.published || '', t.title || '', t.region || '',
+          v.verified_at ? ('已核对正文+' + (v.attachments_checked || 0) + '附件') : '未核对',
+          models.length ? models.map(function (r) { return r.model; }).join(' / ') : '无',
+          models.length ? models[0].score + '%' : '—', t.url || '']);
+      });
+      var csv = '\ufeff' + rows.map(function (r) {
+        return r.map(function (c) { return '"' + String(c).replace(/"/g, '""') + '"'; }).join(',');
+      }).join('\r\n');
+      var blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = '招标信息与推荐机型对照表_' + new Date().toISOString().slice(0, 10) + '.csv';
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+  }
+
   function loadTender(t) {
     if (!t) return;
     state.activeVerification = t.verification || null;
@@ -352,19 +452,22 @@
       renderCatalog();
       populateTenders();
       bind();
+      bindTable();
+      renderTable();
       var params = new URLSearchParams(window.location.search);
       var tid = params.get('tender');
       var q = params.get('q');
       if (tid) {
         var found = state.tenders.filter(function (t) { return t.id === tid; })[0];
         if (found) {
+          $('manualDetails').open = true;
           $('tenderSelect').value = String(state.tenders.indexOf(found));
           loadTender(found);
         }
       } else if (q) {
         $('textInput').value = q;
+        runMatch();
       }
-      runMatch();
     }).catch(function (err) {
       $('matchList').innerHTML = '<div class="empty"><h3>产品库加载失败</h3><p>' + esc(err.message) + '</p></div>';
     });
