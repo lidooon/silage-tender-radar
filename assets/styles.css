@@ -180,6 +180,7 @@ button { cursor: pointer; }
 .card-meta i { width: 3px; height: 3px; border-radius: 50%; background: currentColor; }
 .tag { background: #f2f6f0; border: 1px solid #e2ebe0; color: #4c6b58; border-radius: 4px; padding: 1px 7px; }
 .card-link { margin-left: auto; color: var(--green); font-weight: 600; }
+.card-link + .card-link { margin-left: 12px; }
 .card-link:hover { text-decoration: underline; }
 
 .empty { text-align: center; padding: 60px 20px; color: var(--ink-faint); }
