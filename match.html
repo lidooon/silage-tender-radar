@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="根据招标文件要求，自动匹配公司青贮装备机型">
-  <title>机型智能匹配 · 青贮机械招标雷达</title>
+  <meta name="description" content="全部招标信息与公司推荐机型对照表，逐条核对正文与附件后自动生成">
+  <title>招标 × 机型对照表 · 青贮机械招标雷达</title>
   <link rel="stylesheet" href="./assets/styles.css">
   <link rel="stylesheet" href="./assets/match.css">
 </head>
@@ -30,97 +30,134 @@
 <main>
   <section class="match-hero">
     <div class="wrap">
-      <span class="eyebrow"><span class="pulse"></span> 公司产品库 · 13 款机型</span>
-      <h1>把招标要求填进去，<em>自动挑机型</em></h1>
-      <p>按设备类型、割幅、功率、草捆规格等条件筛选，或直接粘贴招标公告文字，系统自动识别需求并给出最匹配的公司产品与匹配理由。</p>
+      <span class="eyebrow"><span class="pulse"></span> 已核对正文与附件 · 自动带出结果</span>
+      <h1>招标信息 × <em>推荐机型对照表</em></h1>
+      <p>每条公告均已核对原文及附件设备清单，自动对应公司 13 款产品；没有可匹配机型的直接标「无」，无需手动筛选。</p>
     </div>
   </section>
 
-  <section class="wrap match-layout">
-    <div class="filter-panel">
-      <div class="panel-head">
-        <h2>筛选条件</h2>
-        <button type="button" id="resetMatch" class="text-btn">重置</button>
+  <section class="wrap table-section">
+    <div class="table-toolbar">
+      <div class="table-tabs" id="tableTabs">
+        <button type="button" class="active" data-filter="all">全部</button>
+        <button type="button" data-filter="matched">有推荐机型</button>
+        <button type="button" data-filter="none">无匹配</button>
       </div>
-
-      <div class="field">
-        <label for="tenderSelect">从商机看板选一条招标（可选）</label>
-        <select id="tenderSelect"><option value="">— 手动填写条件 —</option></select>
-        <p id="tenderStatus" class="tender-status" hidden></p>
+      <div class="table-tools">
+        <input type="search" id="tableSearch" placeholder="搜索项目 / 地区 / 机型…" aria-label="搜索对照表">
+        <button type="button" class="export-btn" id="exportTable">导出对照表 CSV</button>
       </div>
-
-      <div class="field">
-        <label for="categorySelect">设备类型</label>
-        <select id="categorySelect">
-          <option value="auto">自动识别（按关键词/原文判断）</option>
-          <option value="harvester">自走式青饲料收获机</option>
-          <option value="harvester_baler">青饲料收获圆捆打捆机</option>
-          <option value="baler">打捆装备（含打捆包膜一体/收获打捆一体）</option>
-          <option value="baler_wrapper">圆捆打捆包膜一体机</option>
-          <option value="wrapper">悬挂式圆捆包膜机</option>
-        </select>
-      </div>
-
-      <div class="field-row">
-        <div class="field">
-          <label for="widthInput">割幅 / 捡拾宽度 ≥ (mm)</label>
-          <input id="widthInput" type="number" min="0" placeholder="如 2600">
-        </div>
-        <div class="field">
-          <label for="powerInput">发动机功率 ≥ (kW)</label>
-          <input id="powerInput" type="number" min="0" placeholder="如 206">
-        </div>
-      </div>
-
-      <div class="field-row">
-        <div class="field">
-          <label for="baleDInput">草捆直径 (mm)</label>
-          <input id="baleDInput" type="number" min="0" placeholder="如 1000">
-        </div>
-        <div class="field">
-          <label for="baleLInput">草捆长度 (mm)</label>
-          <input id="baleLInput" type="number" min="0" placeholder="如 850">
-        </div>
-      </div>
-
-      <div class="field">
-        <label>特殊要求</label>
-        <div class="check-grid">
-          <label><input type="checkbox" id="chkNational4"> 国四排放</label>
-          <label><input type="checkbox" id="chkTrack"> 履带式</label>
-          <label><input type="checkbox" id="chkSelf"> 自走式</label>
-          <label><input type="checkbox" id="chkWrap"> 需打捆包膜</label>
-        </div>
-      </div>
-
-      <div class="field">
-        <label for="textInput">或粘贴招标原文 / 需求描述</label>
-        <textarea id="textInput" rows="5" placeholder="例：采购自走式青饲料收获机1台，割幅不低于2.6米，国四发动机，功率≥200kW…"></textarea>
-        <small class="hint">会自动识别机型、割幅、功率、草捆规格、国四、履带等要求</small>
-      </div>
-
-      <button type="button" id="runMatch" class="primary-btn">开始智能匹配</button>
     </div>
-
-    <div class="match-results">
-      <div class="result-head">
-        <div>
-          <h2>匹配结果</h2>
-          <p id="detectedReq" class="detected">等待输入条件…</p>
-        </div>
-        <span class="result-count" id="matchCount">—</span>
-      </div>
-      <div id="matchList" class="match-list"></div>
-      <div class="empty" id="matchEmpty" hidden>
-        <h3>没有找到合适的机型</h3>
-        <p>试试放宽割幅/功率要求，或切换设备类型。</p>
-      </div>
-
-      <details class="catalog-toggle">
-        <summary>查看全部 13 款公司机型参数一览</summary>
-        <div id="catalogTable" class="catalog-table"></div>
-      </details>
+    <div class="table-summary" id="tableSummary">加载中…</div>
+    <div class="table-wrap">
+      <table class="mapping-table" id="mappingTable">
+        <thead>
+          <tr>
+            <th>发布日期</th>
+            <th>招标 / 中标项目</th>
+            <th>地区</th>
+            <th>核对情况</th>
+            <th>推荐机型</th>
+            <th>匹配度</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody id="mappingBody"></tbody>
+      </table>
     </div>
+    <button type="button" class="load-more" id="tableMore" hidden>加载更多</button>
+  </section>
+
+  <section class="wrap manual-section">
+    <details class="manual-details" id="manualDetails">
+      <summary>手动条件筛选 / 单条深度匹配（可选）</summary>
+      <div class="match-layout">
+        <div class="filter-panel">
+          <div class="panel-head">
+            <h2>筛选条件</h2>
+            <button type="button" id="resetMatch" class="text-btn">重置</button>
+          </div>
+
+          <div class="field">
+            <label for="tenderSelect">从商机看板选一条招标（可选）</label>
+            <select id="tenderSelect"><option value="">— 手动填写条件 —</option></select>
+            <p id="tenderStatus" class="tender-status" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="categorySelect">设备类型</label>
+            <select id="categorySelect">
+              <option value="auto">自动识别（按关键词/原文判断）</option>
+              <option value="harvester">自走式青饲料收获机</option>
+              <option value="harvester_baler">青饲料收获圆捆打捆机</option>
+              <option value="baler">打捆装备（含打捆包膜一体/收获打捆一体）</option>
+              <option value="baler_wrapper">圆捆打捆包膜一体机</option>
+              <option value="wrapper">悬挂式圆捆包膜机</option>
+            </select>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="widthInput">割幅 / 捡拾宽度 ≥ (mm)</label>
+              <input id="widthInput" type="number" min="0" placeholder="如 2600">
+            </div>
+            <div class="field">
+              <label for="powerInput">发动机功率 ≥ (kW)</label>
+              <input id="powerInput" type="number" min="0" placeholder="如 206">
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="baleDInput">草捆直径 (mm)</label>
+              <input id="baleDInput" type="number" min="0" placeholder="如 1000">
+            </div>
+            <div class="field">
+              <label for="baleLInput">草捆长度 (mm)</label>
+              <input id="baleLInput" type="number" min="0" placeholder="如 850">
+            </div>
+          </div>
+
+          <div class="field">
+            <label>特殊要求</label>
+            <div class="check-grid">
+              <label><input type="checkbox" id="chkNational4"> 国四排放</label>
+              <label><input type="checkbox" id="chkTrack"> 履带式</label>
+              <label><input type="checkbox" id="chkSelf"> 自走式</label>
+              <label><input type="checkbox" id="chkWrap"> 需打捆包膜</label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="textInput">或粘贴招标原文 / 需求描述</label>
+            <textarea id="textInput" rows="5" placeholder="例：采购自走式青饲料收获机1台，割幅不低于2.6米，国四发动机，功率≥200kW…"></textarea>
+            <small class="hint">会自动识别机型、割幅、功率、草捆规格、国四、履带等要求</small>
+          </div>
+
+          <button type="button" id="runMatch" class="primary-btn">开始智能匹配</button>
+        </div>
+
+        <div class="match-results">
+          <div class="result-head">
+            <div>
+              <h2>手动匹配结果</h2>
+              <p id="detectedReq" class="detected">等待输入条件…</p>
+            </div>
+            <span class="result-count" id="matchCount">—</span>
+          </div>
+          <div id="matchList" class="match-list"></div>
+          <div class="empty" id="matchEmpty" hidden>
+            <h3>没有找到合适的机型</h3>
+            <p>试试放宽割幅/功率要求，或切换设备类型。</p>
+          </div>
+
+          <details class="catalog-toggle">
+            <summary>查看全部 13 款公司机型参数一览</summary>
+            <div id="catalogTable" class="catalog-table"></div>
+          </details>
+        </div>
+      </div>
+    </details>
   </section>
 </main>
 
@@ -131,6 +168,7 @@
   </div>
 </footer>
 
+<script src="./assets/matcher.js"></script>
 <script src="./assets/match.js"></script>
 </body>
 </html>
