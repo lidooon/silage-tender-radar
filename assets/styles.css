@@ -185,6 +185,7 @@ button { cursor: pointer; }
 }
 .card-match.muted { background: #f7f8f6; border-color: var(--line); }
 .cm-label { font-size: 11px; font-weight: 700; color: var(--green); flex: none; }
+.cm-verified { font-size: 10px; color: var(--green); background: #fff; border: 1px solid #cfe3ca; border-radius: 4px; padding: 2px 6px; flex: none; }
 .card-match.muted .cm-label { color: var(--ink-faint); }
 .cm-item { display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap; background: #fff; border: 1px solid #cfe3ca; border-radius: 6px; padding: 3px 8px; }
 .cm-item b { color: var(--ink); font-weight: 700; }
