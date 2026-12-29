@@ -388,11 +388,11 @@ def main():
             item["verification"] = info
             if info["matched_models"]:
                 matched_count += 1
-                m = info["matched_models"][0]
-                item["summary"] = f"【已核对正文/附件】推荐 {m['model']}（{m['score']}%）。" + (info["verified_summary"][:160] or item.get("summary", ""))
-                item["keywords"] = sorted(set((item.get("keywords") or []) + ["已核对"]))
+                detail = info["verified_summary"][:180] or "公告及附件含青贮收获/打捆包膜类设备"
+                item["summary"] = "【已核对正文/附件】" + detail
             else:
-                item["summary"] = f"【已核对正文/附件】{info['no_match_reason']}。" + (info["verified_summary"][:120] or "")
+                detail = info["verified_summary"][:160] or "未见青贮收获/打捆包膜类设备参数"
+                item["summary"] = "【已核对正文/附件】" + detail
             if idx % 10 == 0 or idx == len(target):
                 log(f"进度 {idx}/{len(target)}，已匹配 {matched_count} 条")
         except Exception as exc:  # noqa: BLE001
