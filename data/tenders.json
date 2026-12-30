@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:18:45+08:00",
+  "updated_at": "2026-12-30T09:35:20+08:00",
   "keywords": [
     "青贮机",
     "青贮机械",
@@ -24,7 +24,6 @@
     "全国公共资源交易平台",
     "全国公共资源交易平台(山西省)",
     "全国公共资源交易平台（山西省）",
-    "全国公共资源交易平台（河南省·信阳市）",
     "公开招标信息平台",
     "内蒙古自治区公共资源交易网",
     "军队采购网",
@@ -937,48 +936,6 @@
           "matched_params": [],
           "unmatched_params": [
             "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
-      }
-    },
-    {
-      "title": "淮滨县供销合作社联合社国机集团2026年定点帮扶淮滨县供销社农机服务队项目二次招标公告",
-      "url": "https://ggzyjy.xinyang.gov.cn/jyxx/002002/002002001/20261225/8ef8837b-b870-415b-82ab-fc312b3ad38c.html",
-      "source": "全国公共资源交易平台（河南省·信阳市）",
-      "published": "2026-12-25",
-      "region": "河南 信阳",
-      "type": "招标公告",
-      "budget": "339.1 万元",
-      "deadline": "2027-01-15 09:00",
-      "buyer": "淮滨县供销合作社联合社",
-      "project_id": "淮财公开招标-2026-29",
-      "summary": "【已核对正文/附件】公告中虽涉及相关 equipment，但未匹配到具体公司机型。拖拉机；播种机",
-      "keywords": [
-        "农机设备采购"
-      ],
-      "id": "32ce654faed26436",
-      "verification": {
-        "verified_at": "2026-12-29T11:42:16+08:00",
-        "page_ok": true,
-        "attachments_checked": 0,
-        "text_len": 4030,
-        "equipment": [
-          "拖拉机",
-          "播种机"
-        ],
-        "our_related": [],
-        "requirements": {
-          "track": true
-        },
-        "matched_models": [],
-        "no_match_reason": "公告中虽涉及相关 equipment，但未匹配到具体公司机型",
-        "verified_summary": "拖拉机；播种机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数",
-            "履带式",
-            "公告中虽涉及相关 equipment，但未匹配到具体公司机型"
           ]
         }
       }
@@ -3835,6 +3792,19 @@
           "unmatched_params": []
         }
       }
+    },
+    {
+      "id": "2634a43599871c4c",
+      "title": "联合国开发计划署黎巴嫩农业机械采购招标 - 维度网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Gc2ZjYUJyaW56YUtIanFaNnp2M0NXcnJUekVZV1B4ZEozcHp0clljTGY5ejdLT1RwYjR2MGJlTVVXa0YzVVJQd1RjQ1pHWUlvWlVHZ01QU0c?oc=5",
+      "source": "Google 新闻",
+      "published": "2026-12-07",
+      "region": "",
+      "type": "招标公告",
+      "keywords": [
+        "农机设备采购"
+      ],
+      "summary": "联合国开发计划署黎巴嫩农业机械采购招标 维度网"
     },
     {
       "title": "关于申报中央农作物秸秆综合利用重点县项目资金的公告",
