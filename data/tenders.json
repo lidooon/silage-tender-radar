@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:30:40+08:00",
+  "updated_at": "2026-12-31T11:29:47+08:00",
   "keywords": [
     "青贮机",
     "青贮机械",
@@ -20,23 +20,28 @@
     "中国机电产品招标投标电子交易平台",
     "中策大数据",
     "临夏州公共资源交易中心",
+    "乙方宝招标网",
     "克州公共资源交易网",
     "全国公共资源交易平台",
     "全国公共资源交易平台(山西省)",
     "全国公共资源交易平台（山西省）",
+    "全国公共资源交易平台（河南省·信阳市）",
     "公开招标信息平台",
     "内蒙古自治区公共资源交易网",
     "军队采购网",
     "剑鱼标讯",
     "剑鱼标讯甘肃招标网",
+    "北大荒集团电子采购平台",
     "博州公共资源交易网",
     "唐山市公共资源交易网",
     "喀什地区公共资源交易网",
     "四川省公共资源交易信息网",
     "四川省畜牧科学研究院",
+    "宁夏回族自治区公共资源交易网",
     "宁夏回族自治区政府采购网",
     "安华招标网",
     "安天e采",
+    "开平市人民政府",
     "成都农村产权交易所",
     "新疆维吾尔自治区公共资源交易网",
     "永州市公共资源交易中心",
@@ -49,15 +54,500 @@
     "知了标讯",
     "石家庄市公共资源交易网",
     "纳雍县人民政府",
+    "衡水市公共资源交易中心",
     "西藏自治区公共资源交易平台",
+    "西藏自治区政府采购网",
     "贵州省公共资源交易中心",
+    "贵州省公共资源交易云",
     "赣榆区人民政府",
     "镶黄旗人民政府",
     "阿勒泰地区公共资源交易网",
+    "青海省公共资源交易平台",
     "青海省公共资源交易网"
   ],
-  "count": 122,
+  "count": 139,
   "items": [
+    {
+      "id": "18f7603343b0ec87",
+      "title": "开州区环汉丰湖鲁渝为农服务中心农机设备采购(第三次)(KZQ26A00687)询价公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/xjgg/202612/t20261231_27975998.htm",
+      "source": "中国政府采购网",
+      "published": "2026-12-31",
+      "region": "重庆 开州",
+      "type": "招标公告",
+      "keywords": [
+        "农机设备采购"
+      ],
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
+      "budget": "72.63 万元",
+      "deadline": "2027-01-08 09:30",
+      "buyer": "开州区环汉丰湖鲁渝为农服务中心",
+      "project_id": "KZQ26A00687",
+      "verification": {
+        "verified_at": "2026-12-31T11:21:20+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 3836,
+        "equipment": [],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
+        "verified_summary": "",
+        "match_details": {
+          "matched_params": [],
+          "unmatched_params": [
+            "未见青贮收获/打捆包膜类设备参数"
+          ]
+        }
+      }
+    },
+    {
+      "id": "3d712da6390ca120",
+      "title": "龙坪镇大兴村2026年村集体经济建设项目设备采购合同",
+      "url": "https://ggzy.guizhou.gov.cn/tradeInfo/detailHtml?metaId=1298447442911563776",
+      "source": "贵州省公共资源交易云",
+      "published": "2026-12-31",
+      "region": "贵州 遵义",
+      "type": "中标结果",
+      "keywords": [
+        "农机设备采购",
+        "养殖场设备"
+      ],
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
+      "budget": "127 万元",
+      "buyer": "遵义市播州区龙坪镇人民政府",
+      "project_id": "TMSD-2026-11-21",
+      "verification": {
+        "verified_at": "2026-12-31T11:21:21+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 776,
+        "equipment": [],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
+        "verified_summary": "",
+        "match_details": {
+          "matched_params": [],
+          "unmatched_params": [
+            "未见青贮收获/打捆包膜类设备参数"
+          ]
+        }
+      }
+    },
+    {
+      "id": "31324c90675cf3bd",
+      "title": "门源县2026年第二批中央和省级农业相关转移支付资金建设项目—农作物秸秆综合利用成交结果公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261230_27974997.htm",
+      "source": "中国政府采购网",
+      "published": "2026-12-30",
+      "region": "青海 海北",
+      "type": "中标结果",
+      "keywords": [
+        "秸秆综合利用",
+        "农机设备采购"
+      ],
+      "summary": "【已核对正文/附件】烘干机；粉碎机；输送机",
+      "budget": "155.8 万元",
+      "buyer": "门源回族自治县农牧水利和科技局",
+      "project_id": "青海星翔竞谈(货物)2026-085",
+      "verification": {
+        "verified_at": "2026-12-31T11:21:41+08:00",
+        "page_ok": true,
+        "attachments_checked": 3,
+        "text_len": 35254,
+        "equipment": [
+          "烘干机",
+          "粉碎机",
+          "输送机"
+        ],
+        "our_related": [],
+        "requirements": {
+          "power": 7.5,
+          "national4": true
+        },
+        "matched_models": [
+          {
+            "model": "4QZ-2600",
+            "name": "4QZ-2600型自走式青饲料收获机",
+            "version": "国四",
+            "score": 71,
+            "overspec": 19.85,
+            "reasons": [
+              "功率 206（国四）kW 满足",
+              "国四"
+            ]
+          },
+          {
+            "model": "4QZ-M2600",
+            "name": "4QZ-M2600型自走式青饲料收获机",
+            "version": "国四",
+            "score": 71,
+            "overspec": 19.85,
+            "reasons": [
+              "功率 206（国四）kW 满足",
+              "国四"
+            ]
+          }
+        ],
+        "no_match_reason": "",
+        "verified_summary": "烘干机；粉碎机；输送机",
+        "match_details": {
+          "matched_params": [
+            "功率≥7.5kW（公司最高353kW）",
+            "国四排放"
+          ],
+          "unmatched_params": [
+            "未见青贮收获/打捆包膜类设备参数"
+          ]
+        }
+      }
+    },
+    {
+      "id": "63bef11d94422044",
+      "title": "弓棚子镇农业社会化服务暨秸秆综合利用产业项目结果更正公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/gzgg/202612/t20261230_27969620.htm",
+      "source": "中国政府采购网",
+      "published": "2026-12-30",
+      "region": "吉林 松原",
+      "type": "中标结果",
+      "keywords": [
+        "秸秆综合利用",
+        "打捆机",
+        "捡拾压捆机"
+      ],
+      "summary": "【已核对正文/附件】打捆机；拖拉机；捡拾压捆机；搂草机",
+      "buyer": "扶余市弓棚子镇人民政府",
+      "project_id": "采购计划-[2026]-00122号-HCSY-2026-001",
+      "verification": {
+        "verified_at": "2026-12-31T11:21:42+08:00",
+        "page_ok": true,
+        "attachments_checked": 1,
+        "text_len": 2531,
+        "equipment": [
+          "打捆机",
+          "拖拉机",
+          "捡拾压捆机",
+          "搂草机"
+        ],
+        "our_related": [
+          "打捆机",
+          "捡拾压捆机"
+        ],
+        "requirements": {
+          "category": "baler",
+          "effectiveCategory": "baler"
+        },
+        "matched_models": [
+          {
+            "model": "9YDB-100",
+            "name": "9YDB-100型青饲料圆捆打捆包膜一体机",
+            "version": "标准版",
+            "score": 60,
+            "overspec": 0,
+            "reasons": [
+              "设备类型匹配：圆捆打捆包膜一体机"
+            ]
+          },
+          {
+            "model": "4QYM-1210",
+            "name": "4QYM-1210型青饲料圆捆打捆包膜一体机",
+            "version": "标准版",
+            "score": 60,
+            "overspec": 0,
+            "reasons": [
+              "设备类型匹配：圆捆打捆包膜一体机"
+            ]
+          }
+        ],
+        "no_match_reason": "",
+        "verified_summary": "打捆机；拖拉机；捡拾压捆机；搂草机",
+        "match_details": {
+          "matched_params": [
+            "设备类型：打捆机、捡拾压捆机"
+          ],
+          "unmatched_params": []
+        }
+      }
+    },
+    {
+      "id": "ae194a620e80a3f8",
+      "title": "郑州航空港经济综合实验区大马乡人民政府农机设备采购项目-成交公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202612/t20261230_27974651.htm",
+      "source": "中国政府采购网",
+      "published": "2026-12-30",
+      "region": "河南 郑州",
+      "type": "中标结果",
+      "keywords": [
+        "农机设备采购"
+      ],
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
+      "budget": "59.8 万元",
+      "buyer": "郑州航空港经济综合实验区大马乡人民政府",
+      "project_id": "郑港财采询价-2026-2",
+      "verification": {
+        "verified_at": "2026-12-31T11:21:42+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 1937,
+        "equipment": [],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
+        "verified_summary": "",
+        "match_details": {
+          "matched_params": [],
+          "unmatched_params": [
+            "未见青贮收获/打捆包膜类设备参数"
+          ]
+        }
+      }
+    },
+    {
+      "id": "76b32e4c6a41e2af",
+      "title": "2026年新型农村集体经济农机租赁项目(二次)公开招标公告",
+      "url": "http://hsggzy.hengshui.gov.cn/002/002009/002009001/002009001001/20261230/44e745e4-f64a-4e5a-8173-1b00b419e4bc.html",
+      "source": "衡水市公共资源交易中心",
+      "published": "2026-12-30",
+      "region": "河北 衡水",
+      "type": "招标公告",
+      "keywords": [
+        "农机设备采购"
+      ],
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
+      "budget": "91.4 万元",
+      "deadline": "2027-01-20 09:00",
+      "project_id": "HB2026128050010001",
+      "verification": {
+        "verified_at": "2026-12-31T11:21:42+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 2140,
+        "equipment": [],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
+        "verified_summary": "",
+        "match_details": {
+          "matched_params": [],
+          "unmatched_params": [
+            "未见青贮收获/打捆包膜类设备参数"
+          ]
+        }
+      }
+    },
+    {
+      "id": "347eb694c3b291ed",
+      "title": "弓棚子镇农业社会化服务暨秸秆综合利用产业项目中标(成交)结果公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261229_27966054.htm",
+      "source": "中国政府采购网",
+      "published": "2026-12-29",
+      "region": "吉林 松原",
+      "type": "中标结果",
+      "keywords": [
+        "秸秆综合利用",
+        "打捆机"
+      ],
+      "summary": "【已核对正文/附件】打捆机；拖拉机；捡拾压捆机；搂草机",
+      "budget": "389.4 万元",
+      "buyer": "扶余市弓棚子镇人民政府",
+      "project_id": "采购计划-[2026]-00122号-HCSY-2026-001",
+      "verification": {
+        "verified_at": "2026-12-31T11:21:43+08:00",
+        "page_ok": true,
+        "attachments_checked": 2,
+        "text_len": 32527,
+        "equipment": [
+          "打捆机",
+          "拖拉机",
+          "捡拾压捆机",
+          "搂草机"
+        ],
+        "our_related": [
+          "打捆机",
+          "捡拾压捆机"
+        ],
+        "requirements": {
+          "category": "baler",
+          "effectiveCategory": "baler"
+        },
+        "matched_models": [
+          {
+            "model": "9YDB-100",
+            "name": "9YDB-100型青饲料圆捆打捆包膜一体机",
+            "version": "标准版",
+            "score": 60,
+            "overspec": 0,
+            "reasons": [
+              "设备类型匹配：圆捆打捆包膜一体机"
+            ]
+          },
+          {
+            "model": "4QYM-1210",
+            "name": "4QYM-1210型青饲料圆捆打捆包膜一体机",
+            "version": "标准版",
+            "score": 60,
+            "overspec": 0,
+            "reasons": [
+              "设备类型匹配：圆捆打捆包膜一体机"
+            ]
+          }
+        ],
+        "no_match_reason": "",
+        "verified_summary": "打捆机；拖拉机；捡拾压捆机；搂草机",
+        "match_details": {
+          "matched_params": [
+            "设备类型：打捆机、捡拾压捆机"
+          ],
+          "unmatched_params": []
+        }
+      }
+    },
+    {
+      "id": "a1b375ca4d25eb7e",
+      "title": "屏山县屏山镇人民政府屏山镇青贮饲料加工厂建设项目中标(成交)结果公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202612/t20261229_27964000.htm",
+      "source": "中国政府采购网",
+      "published": "2026-12-29",
+      "region": "四川 宜宾",
+      "type": "中标结果",
+      "keywords": [
+        "青贮饲料",
+        "青贮机械"
+      ],
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
+      "budget": "153.86 万元",
+      "buyer": "屏山县屏山镇人民政府",
+      "project_id": "N5115292026000186",
+      "verification": {
+        "verified_at": "2026-12-31T11:21:43+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 1832,
+        "equipment": [],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
+        "verified_summary": "",
+        "match_details": {
+          "matched_params": [],
+          "unmatched_params": [
+            "未见青贮收获/打捆包膜类设备参数"
+          ]
+        }
+      }
+    },
+    {
+      "id": "11b0dd6aed59853c",
+      "title": "周至县2026年农作物秸秆综合利用项目(二次)中标(成交)结果公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202612/t20261229_27961303.htm",
+      "source": "中国政府采购网",
+      "published": "2026-12-29",
+      "region": "陕西 西安",
+      "type": "中标结果",
+      "keywords": [
+        "秸秆综合利用",
+        "农机设备采购"
+      ],
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
+      "budget": "34.88 万元",
+      "buyer": "西安市周至县农业机械化推广工作站",
+      "project_id": "QH2026-CS--118.1B1",
+      "verification": {
+        "verified_at": "2026-12-31T11:21:44+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 2091,
+        "equipment": [],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
+        "verified_summary": "",
+        "match_details": {
+          "matched_params": [],
+          "unmatched_params": [
+            "未见青贮收获/打捆包膜类设备参数"
+          ]
+        }
+      }
+    },
+    {
+      "id": "6d7eac3b8dd938f1",
+      "title": "宝清县龙头镇人民政府黑龙江省双鸭山市宝清县龙头镇龙头村西龙屯农机具设备购置项目招标公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261229_27959550.htm",
+      "source": "中国政府采购网",
+      "published": "2026-12-29",
+      "region": "黑龙江 双鸭山",
+      "type": "招标公告",
+      "keywords": [
+        "农机设备采购"
+      ],
+      "summary": "【已核对正文/附件】播种机",
+      "budget": "229.7 万元",
+      "deadline": "2027-01-19 09:30",
+      "project_id": "[230523]XYDZB[GK]20260001",
+      "verification": {
+        "verified_at": "2026-12-31T11:21:44+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 2268,
+        "equipment": [
+          "播种机"
+        ],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
+        "verified_summary": "播种机",
+        "match_details": {
+          "matched_params": [],
+          "unmatched_params": [
+            "未见青贮收获/打捆包膜类设备参数"
+          ]
+        }
+      }
+    },
+    {
+      "id": "eeced1d088d67852",
+      "title": "2026年察隅县竹瓦根镇人民政府饲草料粗加工设备采购项目政府采购意向公告",
+      "url": "http://www.ccgp-xizang.gov.cn/freecms/site/xizang/xzcggg/info/2026/180881.html",
+      "source": "西藏自治区政府采购网",
+      "published": "2026-12-29",
+      "region": "西藏 林芝",
+      "type": "采购意向",
+      "keywords": [
+        "青贮机",
+        "饲草收获机",
+        "牧草机械"
+      ],
+      "summary": "察隅县竹瓦根镇2027年饲草料粗加工设备采购项目采购意向，拟采购饲草田间收储装备（自走式饲料收获机1台）及农用饲草集运装备，预算100万元，预计2027年8月采购。",
+      "budget": "100 万元",
+      "buyer": "察隅县竹瓦根镇人民政府",
+      "verification": {
+        "verified_at": "2026-12-31T11:29:47+08:00",
+        "page_ok": false,
+        "attachments_checked": 0,
+        "text_len": 0,
+        "equipment": [],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "西藏自治区政府采购网连接超时，未能自动读取正文及附件；检索摘要显示拟采购自走式饲料收获机1台及饲草集运装备，预算100万元，以原文为准",
+        "verified_summary": "",
+        "match_details": {
+          "matched_params": [],
+          "unmatched_params": [
+            "西藏自治区政府采购网连接超时，未能自动读取正文及附件"
+          ]
+        }
+      }
+    },
     {
       "title": "镶黄旗绿色农畜产品肉羊育肥养殖标准化基地建设(EPC)询价公告",
       "url": "https://www.nmxhq.gov.cn/nmxhq/ywdt/tzgg/2026122809275593186/index.html",
@@ -66,7 +556,7 @@
       "region": "内蒙古 锡林郭勒",
       "type": "招标公告",
       "buyer": "镶黄旗农牧水利科技局",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。青贮窖",
+      "summary": "【已核对正文/附件】青贮窖",
       "keywords": [
         "青贮",
         "养殖配套项目"
@@ -84,13 +574,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "青贮窖",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "青贮窖"
       }
     },
     {
@@ -104,7 +588,7 @@
       "deadline": "2027-01-20 09:15",
       "buyer": "平山县农业农村局本级",
       "project_id": "PSXGK20260072",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目",
         "农机设备采购"
@@ -120,13 +604,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -139,7 +617,7 @@
       "budget": "516.69 万元",
       "buyer": "肇东市乡村振兴局",
       "project_id": "[231282]DPYZB[GK]20260004-1",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。拖拉机；播种机",
+      "summary": "【已核对正文/附件】拖拉机；播种机",
       "keywords": [
         "农机设备采购"
       ],
@@ -157,13 +635,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "拖拉机；播种机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "拖拉机；播种机"
       }
     },
     {
@@ -176,7 +648,7 @@
       "budget": "209.77 万元",
       "buyer": "贵定县盘江镇人民政府",
       "project_id": "GZHLD-ZBCG-2026-19-1",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。抛秧机；播种机；植保无人机；烘干机；粉碎机",
+      "summary": "【已核对正文/附件】抛秧机；播种机；植保无人机；烘干机；粉碎机",
       "keywords": [
         "农机设备采购"
       ],
@@ -197,13 +669,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "抛秧机；播种机；植保无人机；烘干机；粉碎机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "抛秧机；播种机；植保无人机；烘干机；粉碎机"
       }
     },
     {
@@ -216,7 +682,7 @@
       "budget": "464.47 万元",
       "buyer": "青河县农业农村局",
       "project_id": "E6543003923001295001",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目"
       ],
@@ -231,13 +697,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -250,7 +710,7 @@
       "budget": "46.8 万元",
       "buyer": "合江县乡村振兴局",
       "project_id": "N5105222026000253",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。地磅",
+      "summary": "【已核对正文/附件】地磅",
       "keywords": [
         "农机设备采购"
       ],
@@ -267,13 +727,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "地磅",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "地磅"
       }
     },
     {
@@ -287,7 +741,7 @@
       "deadline": "2027-01-22 09:15",
       "buyer": "平山县农业农村局本级",
       "project_id": "PSXGK20260073",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。粉碎机",
+      "summary": "【已核对正文/附件】粉碎机",
       "keywords": [
         "养殖配套项目"
       ],
@@ -304,13 +758,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "粉碎机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "粉碎机"
       }
     },
     {
@@ -323,7 +771,7 @@
       "budget": "290.13 万元",
       "buyer": "十堰市郧阳区农业机械服务中心本级",
       "project_id": "420321202601000962",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "农机设备采购"
       ],
@@ -338,13 +786,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -357,7 +799,7 @@
       "budget": "96.7 万元",
       "buyer": "通榆县团结乡人民政府",
       "project_id": "采购计划-[2026]-00202号-ZXZB-2026-020",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。拖拉机；旋耕机",
+      "summary": "【已核对正文/附件】拖拉机；旋耕机",
       "keywords": [
         "农机设备采购"
       ],
@@ -375,13 +817,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "拖拉机；旋耕机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "拖拉机；旋耕机"
       }
     },
     {
@@ -394,7 +830,7 @@
       "budget": "700.35 万元",
       "buyer": "五常市农业农村局(五常市乡村振兴局)",
       "project_id": "[230184]SDGCZX[GK]20260001",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "农机设备采购"
       ],
@@ -404,6 +840,63 @@
         "page_ok": true,
         "attachments_checked": 0,
         "text_len": 3199,
+        "equipment": [],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
+        "verified_summary": ""
+      }
+    },
+    {
+      "title": "2026年财政常态化帮扶资金产业项目(一-四标段)公开招标公告",
+      "url": "https://www.sjzsggzyjyzx.org.cn/jyxxzccg/210111.jhtml",
+      "source": "石家庄市公共资源交易网",
+      "published": "2026-12-28",
+      "region": "河北 石家庄",
+      "type": "招标公告",
+      "budget": "1432.75 万元",
+      "deadline": "2027-01-21 09:15",
+      "project_id": "PSXGK20260075",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
+      "keywords": [
+        "农机设备采购",
+        "养殖配套项目"
+      ],
+      "id": "0032aaa827df679b",
+      "verification": {
+        "verified_at": "2026-12-29T11:42:05+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 2518,
+        "equipment": [],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
+        "verified_summary": ""
+      }
+    },
+    {
+      "id": "0debb1fa1371a42d",
+      "title": "宁夏农垦2026年大中型水库移民后期扶持项目巴浪湖农场机械购置工程中标公告",
+      "url": "https://ggzyjy.fzggw.nx.gov.cn/dzjy/001001/001001002/001001002003/20261228/20e87577-c9c4-460f-922d-f2f9db97118f.html",
+      "source": "宁夏回族自治区公共资源交易网",
+      "published": "2026-12-28",
+      "region": "宁夏",
+      "type": "中标结果",
+      "keywords": [
+        "农机设备采购"
+      ],
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
+      "budget": "219.1 万元",
+      "buyer": "宁夏农垦",
+      "project_id": "D6400000141102585",
+      "verification": {
+        "verified_at": "2026-12-31T11:23:02+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 1422,
         "equipment": [],
         "our_related": [],
         "requirements": {},
@@ -419,26 +912,60 @@
       }
     },
     {
-      "title": "2026年财政常态化帮扶资金产业项目(一-四标段)公开招标公告",
-      "url": "https://www.sjzsggzyjyzx.org.cn/jyxxzccg/210111.jhtml",
-      "source": "石家庄市公共资源交易网",
+      "id": "e962f89563dfebe1",
+      "title": "黑龙江北大荒农业股份有限公司新华分公司2026年机械设备购置项目中标结果公示",
+      "url": "https://bdhzb.cn/jyfwdt/004003/004003005/20261228/c2117c1a-c905-410d-a856-b793c1ee7e69.html",
+      "source": "北大荒集团电子采购平台",
       "published": "2026-12-28",
-      "region": "河北 石家庄",
-      "type": "招标公告",
-      "budget": "1432.75 万元",
-      "deadline": "2027-01-21 09:15",
-      "project_id": "PSXGK20260075",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "region": "黑龙江 鹤岗",
+      "type": "中标结果",
       "keywords": [
-        "农机设备采购",
-        "养殖配套项目"
+        "农机设备采购"
       ],
-      "id": "0032aaa827df679b",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
+      "budget": "36.46 万元",
+      "buyer": "黑龙江北大荒农业股份有限公司新华分公司",
+      "project_id": "BDHQC202611076-1",
       "verification": {
-        "verified_at": "2026-12-29T11:42:05+08:00",
+        "verified_at": "2026-12-31T11:23:02+08:00",
         "page_ok": true,
         "attachments_checked": 0,
-        "text_len": 2518,
+        "text_len": 814,
+        "equipment": [],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
+        "verified_summary": "",
+        "match_details": {
+          "matched_params": [],
+          "unmatched_params": [
+            "未见青贮收获/打捆包膜类设备参数"
+          ]
+        }
+      }
+    },
+    {
+      "id": "45c5279a2612d8e3",
+      "title": "2026年贵南县草原畜牧业转型升级建设项目.合同公告",
+      "url": "https://www.qhggzyjy.gov.cn/ggzy/projectDetail.html?categorynum=001001010&infoid=fa43da67-c639-48e1-a674-50b7e0dd5f2a",
+      "source": "青海省公共资源交易平台",
+      "published": "2026-12-28",
+      "region": "青海 海南州",
+      "type": "中标结果",
+      "keywords": [
+        "饲草牧草机械",
+        "秸秆综合利用",
+        "青贮窖"
+      ],
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
+      "budget": "4732 万元",
+      "project_id": "E6301000076065021",
+      "verification": {
+        "verified_at": "2026-12-31T11:23:03+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 209,
         "equipment": [],
         "our_related": [],
         "requirements": {},
@@ -463,7 +990,7 @@
       "budget": "158.2 万元",
       "buyer": "明水县通达镇人民政府",
       "project_id": "[231225]LKZB[CS]20260002",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "农机设备采购",
         "养殖配套项目"
@@ -479,13 +1006,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -498,7 +1019,7 @@
       "budget": "32.4 万元",
       "buyer": "兵团第三师五十一团农业和林业草原中心",
       "project_id": "B3S51T[2026]59号",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。青贮窖",
+      "summary": "【已核对正文/附件】青贮窖",
       "keywords": [
         "青贮",
         "养殖配套项目"
@@ -516,13 +1037,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "青贮窖",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "青贮窖"
       }
     },
     {
@@ -534,7 +1049,7 @@
       "type": "中标结果",
       "budget": "157.1 万元",
       "project_id": "HXCG-2026-HZ-12-02",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "秸秆综合利用"
       ],
@@ -549,13 +1064,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -568,7 +1077,7 @@
       "budget": "634.18 万元",
       "buyer": "遂宁铭诚农机服务有限责任公司",
       "project_id": "SNJY(2026)0991",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "农机设备采购"
       ],
@@ -583,13 +1092,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -650,13 +1153,102 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "捡拾压捆机",
+        "verified_summary": "捡拾压捆机"
+      }
+    },
+    {
+      "id": "2147a722ecde4972",
+      "title": "开平市2026年秸秆能源化利用重点县项目实施主体公开遴选公告",
+      "url": "https://www.kaiping.gov.cn/jmkpsnyj/gkmlpt/content/3/3608/post_3608169.html",
+      "source": "开平市人民政府",
+      "published": "2026-12-26",
+      "region": "广东 江门",
+      "type": "招标公告",
+      "keywords": [
+        "秸秆综合利用"
+      ],
+      "summary": "【已核对正文/附件】地磅；粉碎机；输送机",
+      "budget": "409 万元",
+      "buyer": "开平市农业农村局",
+      "verification": {
+        "verified_at": "2026-12-31T11:23:04+08:00",
+        "page_ok": true,
+        "attachments_checked": 2,
+        "text_len": 4914,
+        "equipment": [
+          "地磅",
+          "粉碎机",
+          "输送机"
+        ],
+        "our_related": [],
+        "requirements": {
+          "power": 220.0
+        },
+        "matched_models": [
+          {
+            "model": "4QZ-2600",
+            "name": "4QZ-2600型自走式青饲料收获机",
+            "version": "自主变更 · 国四",
+            "score": 63,
+            "overspec": 1.5,
+            "reasons": [
+              "功率 235（国四）kW 满足"
+            ]
+          },
+          {
+            "model": "4QZ-M2600",
+            "name": "4QZ-M2600型自走式青饲料收获机",
+            "version": "自主变更 · 国四",
+            "score": 63,
+            "overspec": 1.5,
+            "reasons": [
+              "功率 235（国四）kW 满足"
+            ]
+          }
+        ],
+        "no_match_reason": "",
+        "verified_summary": "地磅；粉碎机；输送机",
         "match_details": {
           "matched_params": [
-            "设备类型：捡拾压捆机",
-            "自走式"
+            "功率≥220kW（公司最高353kW）"
           ],
-          "unmatched_params": []
+          "unmatched_params": [
+            "未见青贮收获/打捆包膜类设备参数"
+          ]
+        }
+      }
+    },
+    {
+      "id": "5b2d1585cd267273",
+      "title": "江西慧德招标代理有限公司关于江西省瑞金市冈面乡人民政府冈面乡黄沙社区购置大型收割机、翻耕机项目、冈面乡渡头村、上田村收割机购买项目(项目编号:JXHD2026-RJ-X008)询价采购的成交结果公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202612/t20261226_27951981.htm",
+      "source": "中国政府采购网",
+      "published": "2026-12-26",
+      "region": "江西 瑞金",
+      "type": "中标结果",
+      "keywords": [
+        "农机设备采购"
+      ],
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
+      "budget": "98.576 万元",
+      "buyer": "瑞金市冈面乡人民政府",
+      "project_id": "JXHD2026-RJ-X008",
+      "verification": {
+        "verified_at": "2026-12-31T11:23:04+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 1778,
+        "equipment": [],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
+        "verified_summary": "",
+        "match_details": {
+          "matched_params": [],
+          "unmatched_params": [
+            "未见青贮收获/打捆包膜类设备参数"
+          ]
         }
       }
     },
@@ -671,7 +1263,7 @@
       "deadline": "2027-01-07 09:30",
       "buyer": "松桃苗族自治县农业农村局",
       "project_id": "GZZD-ST-ZFCG-2026-1207-03",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目"
       ],
@@ -686,13 +1278,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -705,7 +1291,7 @@
       "budget": "44.28 万元",
       "buyer": "元氏县农业农村局本级",
       "project_id": "HBYK-2026-ZC24",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "秸秆综合利用"
       ],
@@ -720,13 +1306,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -787,14 +1367,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "圆捆打捆机；打捆机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：圆捆打捆机、打捆机",
-            "自走式"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "圆捆打捆机；打捆机"
       }
     },
     {
@@ -805,7 +1378,7 @@
       "region": "甘肃 临夏",
       "type": "招标公告",
       "buyer": "临夏州佳荣源生态养殖有限公司",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。青贮窖",
+      "summary": "【已核对正文/附件】青贮窖",
       "keywords": [
         "青贮",
         "养殖配套项目"
@@ -823,13 +1396,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "青贮窖",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "青贮窖"
       }
     },
     {
@@ -843,7 +1410,7 @@
       "deadline": "2027-01-05 11:00",
       "buyer": "贵州山地美农农业有限公司",
       "project_id": "P5226282026000HMD",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目"
       ],
@@ -858,13 +1425,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -878,7 +1439,7 @@
       "deadline": "2027-01-11 10:00",
       "buyer": "甘孜县农牧农村和科技局",
       "project_id": "N5133282026000159",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "农机设备采购"
       ],
@@ -893,13 +1454,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -911,7 +1466,7 @@
       "type": "采购意向",
       "budget": "791 万元",
       "buyer": "温泉县哈日布呼镇人民政府",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。地磅；青贮池",
+      "summary": "【已核对正文/附件】地磅；青贮池",
       "keywords": [
         "青贮",
         "养殖配套项目",
@@ -931,13 +1486,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "地磅；青贮池",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "地磅；青贮池"
       }
     },
     {
@@ -949,7 +1498,7 @@
       "type": "中标结果",
       "buyer": "双辽市农业技术推广中心",
       "project_id": "采购计划-[2026]-00194号-JLWS20261235",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "秸秆综合利用"
       ],
@@ -964,13 +1513,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -984,7 +1527,7 @@
       "deadline": "2027-01-15 09:30",
       "buyer": "贵定县誉鑫农业科技有限公司",
       "project_id": "P5227232026000HOH",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目"
       ],
@@ -999,13 +1542,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -1063,44 +1600,70 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "打捆机；拖拉机；搂草机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：打捆机"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "打捆机；拖拉机；搂草机"
       }
     },
     {
-      "title": "郑州航空港经济综合实验区大马乡人民政府农机设备采购项目-三次询价公告",
-      "url": "https://www.ccgp.gov.cn/cggg/dfgg/xjgg/202612/t20261224_27940424.htm",
-      "source": "中国政府采购网",
-      "published": "2026-12-24",
-      "region": "河南 郑州",
+      "id": "32ce654faed26436",
+      "title": "淮滨县供销合作社联合社国机集团2026年定点帮扶淮滨县供销社农机服务队项目二次招标公告",
+      "url": "https://ggzyjy.xinyang.gov.cn/jyxx/002002/002002001/20261225/8ef8837b-b870-415b-82ab-fc312b3ad38c.html",
+      "source": "全国公共资源交易平台（河南省·信阳市）",
+      "published": "2026-12-25",
+      "region": "河南 信阳",
       "type": "招标公告",
-      "budget": "80 万元",
-      "deadline": "2026-12-30 09:00",
-      "buyer": "郑州航空港经济综合实验区大马乡人民政府",
-      "project_id": "郑港财采询价-2026-2",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。拖拉机",
+      "budget": "339.1 万元",
+      "deadline": "2027-01-15 09:00",
+      "buyer": "淮滨县供销合作社联合社",
+      "project_id": "淮财公开招标-2026-29",
+      "summary": "【已核对正文/附件】拖拉机；播种机",
       "keywords": [
         "农机设备采购"
       ],
-      "id": "e49ab59da1b33fcf",
       "verification": {
-        "verified_at": "2026-12-29T11:42:25+08:00",
+        "verified_at": "2026-12-29T11:42:16+08:00",
         "page_ok": true,
         "attachments_checked": 0,
-        "text_len": 3556,
+        "text_len": 4030,
         "equipment": [
-          "拖拉机"
+          "拖拉机",
+          "播种机"
         ],
+        "our_related": [],
+        "requirements": {
+          "track": true
+        },
+        "matched_models": [],
+        "no_match_reason": "公告中虽涉及相关 equipment，但未匹配到具体公司机型",
+        "verified_summary": "拖拉机；播种机"
+      }
+    },
+    {
+      "id": "250e54957f5b5543",
+      "title": "盐源县农业农村局盐源县古柏农业园区机械农业发展项目询价公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/xjgg/202612/t20261225_27949562.htm",
+      "source": "中国政府采购网",
+      "published": "2026-12-25",
+      "region": "四川 凉山",
+      "type": "招标公告",
+      "keywords": [
+        "农机设备采购"
+      ],
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
+      "budget": "45 万元",
+      "deadline": "2027-01-05 09:30",
+      "buyer": "盐源县农业农村局",
+      "project_id": "N5134232026000163",
+      "verification": {
+        "verified_at": "2026-12-31T11:23:04+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 2090,
+        "equipment": [],
         "our_related": [],
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "拖拉机",
+        "verified_summary": "",
         "match_details": {
           "matched_params": [],
           "unmatched_params": [
@@ -1110,26 +1673,88 @@
       }
     },
     {
-      "title": "2026张家川县草原畜牧业转型升级项目(张家川县启泽农业发展有限公司建设)竞争性磋商公告",
-      "url": "https://www.gsei.com.cn/html/1662/2026-12-24/content-724465.html",
-      "source": "甘肃经济信息网",
-      "published": "2026-12-24",
-      "region": "甘肃 天水",
-      "type": "招标公告",
-      "budget": "301.8 万元",
-      "buyer": "张家川县启泽农业发展有限公司",
-      "project_id": "YXRCJS2026-127",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。青贮窖",
+      "id": "4b84e86f64504403",
+      "title": "关于打捆机采购的采购项目说明-竞价公告",
+      "url": "https://m.yfbzb.com/inviteBid/detail/20261225_660566654.html",
+      "source": "乙方宝招标网",
+      "published": "2026-12-25",
+      "region": "浙江 杭州",
+      "type": "其他",
       "keywords": [
-        "青贮",
-        "养殖配套项目"
+        "打捆机"
       ],
-      "id": "db6e3e831b7f626a",
+      "summary": "【已核对正文/附件】打捆机",
+      "budget": "5 万元",
+      "deadline": "2026-12-09 18:00",
       "verification": {
-        "verified_at": "2026-12-29T11:42:25+08:00",
+        "verified_at": "2026-12-31T11:23:04+08:00",
         "page_ok": true,
         "attachments_checked": 0,
-        "text_len": 3626,
+        "text_len": 2147,
+        "equipment": [
+          "打捆机"
+        ],
+        "our_related": [
+          "打捆机"
+        ],
+        "requirements": {
+          "category": "baler",
+          "effectiveCategory": "baler"
+        },
+        "matched_models": [
+          {
+            "model": "9YDB-100",
+            "name": "9YDB-100型青饲料圆捆打捆包膜一体机",
+            "version": "标准版",
+            "score": 60,
+            "overspec": 0,
+            "reasons": [
+              "设备类型匹配：圆捆打捆包膜一体机"
+            ]
+          },
+          {
+            "model": "4QYM-1210",
+            "name": "4QYM-1210型青饲料圆捆打捆包膜一体机",
+            "version": "标准版",
+            "score": 60,
+            "overspec": 0,
+            "reasons": [
+              "设备类型匹配：圆捆打捆包膜一体机"
+            ]
+          }
+        ],
+        "no_match_reason": "",
+        "verified_summary": "打捆机",
+        "match_details": {
+          "matched_params": [
+            "设备类型：打捆机"
+          ],
+          "unmatched_params": []
+        }
+      }
+    },
+    {
+      "id": "1ca45a4418ab6131",
+      "title": "乌拉特中旗草原畜牧业转型升级项目(EPC+O模式) 招标公告",
+      "url": "https://www.ggzy.gov.cn/information/deal/html/b/150000/0101/20261225/001525b774a6a6ed43bb9e6b9692afe15344.html",
+      "source": "全国公共资源交易平台",
+      "published": "2026-12-25",
+      "region": "内蒙古 巴彦淖尔",
+      "type": "招标公告",
+      "keywords": [
+        "青贮窖",
+        "饲草牧草机械",
+        "秸秆综合利用"
+      ],
+      "summary": "【已核对正文/附件】青贮窖",
+      "budget": "14013.06 万元",
+      "buyer": "乌拉特中旗农牧和科技局",
+      "project_id": "O1508242026122101",
+      "verification": {
+        "verified_at": "2026-12-31T11:23:15+08:00",
+        "page_ok": true,
+        "attachments_checked": 2,
+        "text_len": 8986,
         "equipment": [
           "青贮窖"
         ],
@@ -1147,6 +1772,68 @@
       }
     },
     {
+      "title": "郑州航空港经济综合实验区大马乡人民政府农机设备采购项目-三次询价公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/xjgg/202612/t20261224_27940424.htm",
+      "source": "中国政府采购网",
+      "published": "2026-12-24",
+      "region": "河南 郑州",
+      "type": "招标公告",
+      "budget": "80 万元",
+      "deadline": "2026-12-30 09:00",
+      "buyer": "郑州航空港经济综合实验区大马乡人民政府",
+      "project_id": "郑港财采询价-2026-2",
+      "summary": "【已核对正文/附件】拖拉机",
+      "keywords": [
+        "农机设备采购"
+      ],
+      "id": "e49ab59da1b33fcf",
+      "verification": {
+        "verified_at": "2026-12-29T11:42:25+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 3556,
+        "equipment": [
+          "拖拉机"
+        ],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
+        "verified_summary": "拖拉机"
+      }
+    },
+    {
+      "title": "2026张家川县草原畜牧业转型升级项目(张家川县启泽农业发展有限公司建设)竞争性磋商公告",
+      "url": "https://www.gsei.com.cn/html/1662/2026-12-24/content-724465.html",
+      "source": "甘肃经济信息网",
+      "published": "2026-12-24",
+      "region": "甘肃 天水",
+      "type": "招标公告",
+      "budget": "301.8 万元",
+      "buyer": "张家川县启泽农业发展有限公司",
+      "project_id": "YXRCJS2026-127",
+      "summary": "【已核对正文/附件】青贮窖",
+      "keywords": [
+        "青贮",
+        "养殖配套项目"
+      ],
+      "id": "db6e3e831b7f626a",
+      "verification": {
+        "verified_at": "2026-12-29T11:42:25+08:00",
+        "page_ok": true,
+        "attachments_checked": 0,
+        "text_len": 3626,
+        "equipment": [
+          "青贮窖"
+        ],
+        "our_related": [],
+        "requirements": {},
+        "matched_models": [],
+        "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
+        "verified_summary": "青贮窖"
+      }
+    },
+    {
       "title": "四川省畜牧科学研究院牛业科学研究所2027-2028年科研试验饲料采购项目磋商邀请",
       "url": "https://www.sasa.cn/article-54617-293038.html",
       "source": "四川省畜牧科学研究院",
@@ -1157,7 +1844,7 @@
       "deadline": "2027-01-08 10:30",
       "buyer": "四川省畜牧科学研究院",
       "project_id": "SCHX-20261101",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "青贮"
       ],
@@ -1172,13 +1859,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -1191,7 +1872,7 @@
       "budget": "17.3 万元",
       "deadline": "2027-01-04 20:20",
       "project_id": "2026-JLJABE-W4109",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。拖拉机",
+      "summary": "【已核对正文/附件】拖拉机",
       "keywords": [
         "农机设备采购",
         "秸秆综合利用"
@@ -1209,13 +1890,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "拖拉机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "拖拉机"
       }
     },
     {
@@ -1229,7 +1904,7 @@
       "deadline": "2027-01-04 09:00",
       "buyer": "绥化市北林区农业农村局",
       "project_id": "[231202]YTZB[CS]20260001-1",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "农机设备采购"
       ],
@@ -1244,13 +1919,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -1264,7 +1933,7 @@
       "deadline": "2026-12-30 10:00",
       "buyer": "江安县迎安镇人民政府",
       "project_id": "N5115232026000154",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目"
       ],
@@ -1279,13 +1948,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -1345,13 +2008,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "打捆机；拖拉机；播种机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：打捆机"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "打捆机；拖拉机；播种机"
       }
     },
     {
@@ -1365,7 +2022,7 @@
       "deadline": "2027-01-04 09:00",
       "buyer": "西和县姜席镇人民政府",
       "project_id": "YD2026N-038",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。拖拉机；旋耕机",
+      "summary": "【已核对正文/附件】拖拉机；旋耕机",
       "keywords": [
         "农机设备采购"
       ],
@@ -1383,13 +2040,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "拖拉机；旋耕机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "拖拉机；旋耕机"
       }
     },
     {
@@ -1403,7 +2054,7 @@
       "deadline": "2026-12-30 16:00",
       "buyer": "泸州市龙马潭区金龙镇雪骡村股份经济合作联合社",
       "project_id": "SC05002220260060",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。揉丝机；搅拌机",
+      "summary": "【已核对正文/附件】揉丝机；搅拌机",
       "keywords": [
         "养殖配套项目",
         "农机设备采购"
@@ -1422,13 +2073,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "揉丝机；搅拌机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "揉丝机；搅拌机"
       }
     },
     {
@@ -1439,7 +2084,7 @@
       "region": "青海 黄南",
       "type": "采购意向",
       "budget": "400 万元",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。粉碎机；青贮窖",
+      "summary": "【已核对正文/附件】粉碎机；青贮窖",
       "keywords": [
         "青贮",
         "养殖配套项目",
@@ -1459,13 +2104,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "粉碎机；青贮窖",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "粉碎机；青贮窖"
       }
     },
     {
@@ -1478,7 +2117,7 @@
       "budget": "262.83 万元",
       "buyer": "张家川回族自治县云景苑种养殖专业合作社",
       "project_id": "YXRCJS2026-128",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。青贮窖",
+      "summary": "【已核对正文/附件】青贮窖",
       "keywords": [
         "青贮",
         "养殖配套项目"
@@ -1496,13 +2135,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "青贮窖",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "青贮窖"
       }
     },
     {
@@ -1559,13 +2192,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "捡拾压捆机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：捡拾压捆机"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "捡拾压捆机"
       }
     },
     {
@@ -1579,7 +2206,7 @@
       "deadline": "2026-12-30 15:00",
       "buyer": "张家川回族自治县建林养殖场",
       "project_id": "YXRCJS2026-125",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。青贮窖",
+      "summary": "【已核对正文/附件】青贮窖",
       "keywords": [
         "青贮",
         "养殖配套项目"
@@ -1597,13 +2224,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "青贮窖",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "青贮窖"
       }
     },
     {
@@ -1661,22 +2282,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "打捆机；拖拉机；搂草机；播种机；方捆打捆机；旋耕机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：打捆机、方捆打捆机",
-            "割幅≥3000mm（公司最大4500mm）",
-            "功率≥147.7kW（公司最高353kW）",
-            "国四排放",
-            "自走式"
-          ],
-          "unmatched_params": [
-            "履带式",
-            "首选机型割幅 2000mm < 要求 3000mm",
-            "首选机型未标注国四",
-            "首选机型非履带式"
-          ]
-        }
+        "verified_summary": "打捆机；拖拉机；搂草机；播种机；方捆打捆机；旋耕机"
       }
     },
     {
@@ -1690,7 +2296,7 @@
       "deadline": "2026-12-30 09:00",
       "buyer": "嫩江市海江镇人民政府",
       "project_id": "[231183]FCZB[TP]20260001",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "农机设备采购"
       ],
@@ -1705,13 +2311,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -1725,7 +2325,7 @@
       "deadline": "2026-12-31 08:30",
       "buyer": "汝州市夏店镇人民政府",
       "project_id": "汝财谈判采购-2026-159",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "农机设备采购"
       ],
@@ -1740,13 +2340,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -1803,13 +2397,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "捡拾压捆机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：捡拾压捆机"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "捡拾压捆机"
       }
     },
     {
@@ -1866,13 +2454,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "捡拾压捆机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：捡拾压捆机"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "捡拾压捆机"
       }
     },
     {
@@ -1884,7 +2466,7 @@
       "type": "采购意向",
       "budget": "1400 万元",
       "buyer": "阿合奇县哈拉奇乡人民政府",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "青贮",
         "养殖配套项目"
@@ -1900,13 +2482,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -1920,7 +2496,7 @@
       "deadline": "2027-01-18 09:00",
       "buyer": "永州市冷水滩区仁湾街道办事处",
       "project_id": "永冷财项(2026)第00206号",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "农机设备采购"
       ],
@@ -1935,13 +2511,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -1954,7 +2524,7 @@
       "budget": "57 万元",
       "buyer": "铁力市农业农村局",
       "project_id": "[230781]HLJYSD[CS]20260001-1",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "农机设备采购"
       ],
@@ -1969,13 +2539,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -1989,7 +2553,7 @@
       "deadline": "2027-01-04 09:30",
       "buyer": "南昌县黄马乡人民政府",
       "project_id": "JXHYZX-2026-CG028-1",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "农机设备采购"
       ],
@@ -2004,13 +2568,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2064,15 +2622,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "搅拌机",
-        "match_details": {
-          "matched_params": [
-            "功率≥48kW（公司最高353kW）"
-          ],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "搅拌机"
       }
     },
     {
@@ -2084,7 +2634,7 @@
       "type": "招标公告",
       "budget": "1288.3542 万元",
       "buyer": "桑植县易森园林绿化工程责任有限公司",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "饲草牧草机械",
         "农机设备采购",
@@ -2101,13 +2651,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2121,7 +2665,7 @@
       "deadline": "2027-01-13 09:00",
       "buyer": "乌审旗农牧局",
       "project_id": "O1506002026113001",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "饲草牧草机械",
         "农机设备采购",
@@ -2138,13 +2682,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2204,16 +2742,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "烘干机；粉碎机；输送机",
-        "match_details": {
-          "matched_params": [
-            "功率≥7.5kW（公司最高353kW）",
-            "国四排放"
-          ],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "烘干机；粉碎机；输送机"
       }
     },
     {
@@ -2227,7 +2756,7 @@
       "deadline": "2027-01-04 09:30",
       "buyer": "尖扎县农牧和科技局",
       "project_id": "青海优正磋商(货物)2026-039",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "青贮"
       ],
@@ -2242,13 +2771,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2262,7 +2785,7 @@
       "deadline": "2026-12-28 17:00",
       "buyer": "扎赉特旗蒙特牛种畜繁育有限公司",
       "project_id": "QT304526126290",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。输送机",
+      "summary": "【已核对正文/附件】输送机",
       "keywords": [
         "青贮",
         "秸秆综合利用"
@@ -2280,13 +2803,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "输送机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "输送机"
       }
     },
     {
@@ -2299,7 +2816,7 @@
       "budget": "1424.30 万元",
       "buyer": "甘孜县农牧农村和科技局",
       "project_id": "N5133282026000156",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目",
         "农机设备采购"
@@ -2315,13 +2832,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2334,7 +2845,7 @@
       "budget": "115.04 万元",
       "buyer": "木里藏族自治县三桷垭乡人民政府",
       "project_id": "N5134222026000149",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目"
       ],
@@ -2349,13 +2860,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2369,7 +2874,7 @@
       "deadline": "2027-01-13 09:30",
       "buyer": "屯昌县南吕镇人民政府",
       "project_id": "HNJS2026-G006-1",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目"
       ],
@@ -2384,13 +2889,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2404,7 +2903,7 @@
       "deadline": "2027-01-13 09:30",
       "buyer": "祁连县农牧水利和科技局",
       "project_id": "宿迁建威公招（货物）2026-037",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目"
       ],
@@ -2419,13 +2918,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2438,7 +2931,7 @@
       "budget": "5072.65 万元",
       "deadline": "2027-02-15 09:30",
       "buyer": "普安县木纳荒野农牧有限公司",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。青贮池",
+      "summary": "【已核对正文/附件】青贮池",
       "keywords": [
         "青贮",
         "养殖配套项目"
@@ -2456,13 +2949,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "青贮池",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "青贮池"
       }
     },
     {
@@ -2476,7 +2963,7 @@
       "deadline": "2026-12-29 15:00",
       "buyer": "张家川回族自治县木河乡瑞达养殖专业合作社",
       "project_id": "YXRCJS2026-123",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。青贮窖",
+      "summary": "【已核对正文/附件】青贮窖",
       "keywords": [
         "青贮",
         "养殖配套项目"
@@ -2494,13 +2981,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "青贮窖",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "青贮窖"
       }
     },
     {
@@ -2513,7 +2994,7 @@
       "budget": "105.09 万元",
       "buyer": "张家川回族自治县俊德农牧农民专业合作社",
       "project_id": "YXRCJS2026-124",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目"
       ],
@@ -2528,13 +3009,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2547,7 +3022,7 @@
       "budget": "82.8 万元",
       "buyer": "逊克县乡村振兴服务中心",
       "project_id": "[231123]XYZFCG[TP]20260002",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。拖拉机；播种机",
+      "summary": "【已核对正文/附件】拖拉机；播种机",
       "keywords": [
         "农机设备采购"
       ],
@@ -2565,13 +3040,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "拖拉机；播种机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "拖拉机；播种机"
       }
     },
     {
@@ -2583,7 +3052,7 @@
       "type": "采购意向",
       "budget": "15274 万元",
       "buyer": "桑植县畜牧水产事务中心",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "饲草牧草机械",
         "农机设备采购",
@@ -2600,13 +3069,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2618,7 +3081,7 @@
       "type": "采购意向",
       "budget": "4400 万元",
       "buyer": "临夏州佳荣源生态养殖有限公司",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。青贮窖",
+      "summary": "【已核对正文/附件】青贮窖",
       "keywords": [
         "青贮",
         "养殖配套项目"
@@ -2636,13 +3099,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "青贮窖",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "青贮窖"
       }
     },
     {
@@ -2656,7 +3113,7 @@
       "deadline": "2027-01-13 09:00",
       "buyer": "合作市农业农村局",
       "project_id": "GNJYSL-ZC-2026-303",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "农机设备采购",
         "养殖配套项目"
@@ -2672,13 +3129,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2692,7 +3143,7 @@
       "deadline": "2027-01-04 10:10",
       "buyer": "阿图什市松他克镇人民政府",
       "project_id": "ATSJYZX-CG-2026143-1",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目"
       ],
@@ -2707,13 +3158,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2727,7 +3172,7 @@
       "deadline": "2026-12-30 09:00",
       "buyer": "甘谷县富祥养殖农民专业合作社",
       "project_id": "GSZXTS2026-XB-3471",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目"
       ],
@@ -2742,13 +3187,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2807,13 +3246,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "圆捆打捆机；打捆机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：圆捆打捆机、打捆机"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "圆捆打捆机；打捆机"
       }
     },
     {
@@ -2826,7 +3259,7 @@
       "budget": "1196.78 万元",
       "buyer": "扶风县农业技术推广服务中心",
       "project_id": "MSXD(2026)BJ第02号",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。播种机；植保无人机",
+      "summary": "【已核对正文/附件】播种机；植保无人机",
       "keywords": [
         "农机设备采购"
       ],
@@ -2844,13 +3277,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "播种机；植保无人机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "播种机；植保无人机"
       }
     },
     {
@@ -2863,7 +3290,7 @@
       "budget": "2942.79 万元",
       "buyer": "温县农业农村局",
       "project_id": "焦公资工程Q2026-016",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "秸秆综合利用",
         "养殖配套项目"
@@ -2879,13 +3306,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2897,7 +3318,7 @@
       "type": "中标结果",
       "budget": "184.92 万元",
       "project_id": "SXJC-ZC-2026031.1BG1",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。粉碎机；输送机",
+      "summary": "【已核对正文/附件】粉碎机；输送机",
       "keywords": [
         "饲草牧草机械",
         "养殖配套项目"
@@ -2916,13 +3337,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "粉碎机；输送机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "粉碎机；输送机"
       }
     },
     {
@@ -2936,7 +3351,7 @@
       "deadline": "2027-01-12 15:00",
       "buyer": "泽库县农牧水利和科技局",
       "project_id": "青海前锦公招(货物)2026-041-1",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "养殖配套项目"
       ],
@@ -2951,13 +3366,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -2967,7 +3376,7 @@
       "published": "2026-12-22",
       "region": "青海 海南",
       "type": "采购意向",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。搅拌机；粉碎机",
+      "summary": "【已核对正文/附件】搅拌机；粉碎机",
       "keywords": [
         "养殖配套项目",
         "农机设备采购"
@@ -2986,13 +3395,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "搅拌机；粉碎机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "搅拌机；粉碎机"
       }
     },
     {
@@ -3003,7 +3406,7 @@
       "region": "河北 张家口",
       "type": "招标公告",
       "project_id": "JLB-JN-20261222",
-      "summary": "【已核对正文/附件】公告中虽涉及相关 equipment，但未匹配到具体公司机型。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "青贮裹包",
         "青贮"
@@ -3021,16 +3424,7 @@
         },
         "matched_models": [],
         "no_match_reason": "公告中虽涉及相关 equipment，但未匹配到具体公司机型",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [
-            "需包膜/裹包"
-          ],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数",
-            "公告中虽涉及相关 equipment，但未匹配到具体公司机型"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -3044,7 +3438,7 @@
       "deadline": "2027-01-05 09:30",
       "buyer": "达州市达川区农机化研究推广应用中心",
       "project_id": "N5117032026000163",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "农机设备采购"
       ],
@@ -3059,13 +3453,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -3131,14 +3519,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "叉车；打捆机；搂草机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：打捆机",
-            "需包膜/裹包"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "叉车；打捆机；搂草机"
       }
     },
     {
@@ -3268,15 +3649,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "包膜机；圆捆包膜机；悬挂式青饲料圆捆包膜机；拖拉机；自走式青饲料收获机；青贮收割机；青饲料收获机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：包膜机、圆捆包膜机、悬挂式青饲料圆捆包膜机",
-            "自走式",
-            "需包膜/裹包"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "包膜机；圆捆包膜机；悬挂式青饲料圆捆包膜机；拖拉机；自走式青饲料收获机；青贮收割机；青饲料收获机"
       }
     },
     {
@@ -3331,15 +3704,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "叉车；输送机",
-        "match_details": {
-          "matched_params": [
-            "功率≥3kW（公司最高353kW）"
-          ],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "叉车；输送机"
       }
     },
     {
@@ -3351,7 +3716,7 @@
       "type": "中标结果",
       "budget": "50.45 万元",
       "project_id": "SC01132220260017",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "id": "49b1fce769d77a14",
       "keywords": [
         "秸秆综合利用"
@@ -3366,13 +3731,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -3383,7 +3742,7 @@
       "published": "2026-12-16",
       "region": "四川 宜宾",
       "type": "招标公告",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "budget": "154 万元",
       "project_id": "N5115292026000186",
       "deadline": "2026-12-28 10:00",
@@ -3401,13 +3760,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -3463,13 +3816,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "捡拾压捆机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：捡拾压捆机"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "捡拾压捆机"
       }
     },
     {
@@ -3532,15 +3879,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "包膜机；圆捆包膜机；悬挂式青饲料圆捆包膜机；拖拉机；自走式青饲料收获机；青贮收割机；青饲料收获机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：包膜机、圆捆包膜机、悬挂式青饲料圆捆包膜机",
-            "自走式",
-            "需包膜/裹包"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "包膜机；圆捆包膜机；悬挂式青饲料圆捆包膜机；拖拉机；自走式青饲料收获机；青贮收割机；青饲料收获机"
       }
     },
     {
@@ -3552,7 +3891,7 @@
       "type": "中标结果",
       "budget": "371.9 万元",
       "project_id": "N5101162026000647",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "id": "2f637ddb2b5a6c20",
       "keywords": [
         "秸秆综合利用"
@@ -3567,13 +3906,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -3639,14 +3972,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "圆草捆打捆包膜一体机；打捆包膜一体机；打捆机；揉丝机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：圆草捆打捆包膜一体机、打捆包膜一体机、打捆机",
-            "需包膜/裹包"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "圆草捆打捆包膜一体机；打捆包膜一体机；打捆机；揉丝机"
       }
     },
     {
@@ -3658,7 +3984,7 @@
       "type": "招标公告",
       "budget": "4995.5 万元",
       "buyer": "甘肃新高原农牧发展有限公司",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。青贮堆场",
+      "summary": "【已核对正文/附件】青贮堆场",
       "id": "d037fc72473d36b8",
       "keywords": [
         "青贮",
@@ -3677,13 +4003,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "青贮堆场",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "青贮堆场"
       }
     },
     {
@@ -3698,7 +4018,7 @@
       "deadline": "2026-12-29 09:30",
       "project_id": "HXCG-2026-HZ-12-01",
       "buyer": "汉中市南郑区协税镇人民政府",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "keywords": [
         "秸秆综合利用"
       ],
@@ -3712,13 +4032,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -3782,29 +4096,8 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "包膜机；叉车；圆捆包膜机；地磅；打捆机；揉丝机；搅拌机；输送机；青贮收割机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：包膜机、圆捆包膜机、打捆机",
-            "自走式",
-            "需包膜/裹包"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "包膜机；叉车；圆捆包膜机；地磅；打捆机；揉丝机；搅拌机；输送机；青贮收割机"
       }
-    },
-    {
-      "id": "2634a43599871c4c",
-      "title": "联合国开发计划署黎巴嫩农业机械采购招标 - 维度网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Gc2ZjYUJyaW56YUtIanFaNnp2M0NXcnJUekVZV1B4ZEozcHp0clljTGY5ejdLT1RwYjR2MGJlTVVXa0YzVVJQd1RjQ1pHWUlvWlVHZ01QU0c?oc=5",
-      "source": "Google 新闻",
-      "published": "2026-12-07",
-      "region": "",
-      "type": "招标公告",
-      "keywords": [
-        "农机设备采购"
-      ],
-      "summary": "联合国开发计划署黎巴嫩农业机械采购招标 维度网"
     },
     {
       "title": "关于申报中央农作物秸秆综合利用重点县项目资金的公告",
@@ -3815,7 +4108,7 @@
       "type": "采购意向",
       "budget": "单项目≤100 万元",
       "deadline": "2026-12-14",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "id": "ba8d4ec18d52b1ea",
       "keywords": [
         "饲草牧草机械",
@@ -3831,13 +4124,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -3897,14 +4184,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "捡拾压捆机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：捡拾压捆机",
-            "自走式"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "捡拾压捆机"
       }
     },
     {
@@ -3964,13 +4244,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "叉车；地磅；打捆机；抓草机；拖拉机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：打捆机"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "叉车；地磅；打捆机；抓草机；拖拉机"
       }
     },
     {
@@ -3984,7 +4258,7 @@
       "deadline": "2026-12-10 09:20",
       "project_id": "N5101162026000647",
       "buyer": "成都市双流区彭镇人民政府",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "id": "64893c091e6e5bb5",
       "keywords": [
         "秸秆综合利用"
@@ -3999,13 +4273,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -4072,14 +4340,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "圆草捆打捆包膜一体机；打捆包膜一体机；打捆机；揉丝机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：圆草捆打捆包膜一体机、打捆包膜一体机、打捆机",
-            "需包膜/裹包"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "圆草捆打捆包膜一体机；打捆包膜一体机；打捆机；揉丝机"
       }
     },
     {
@@ -4142,14 +4403,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "圆草捆打捆包膜一体机；打捆包膜一体机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：圆草捆打捆包膜一体机、打捆包膜一体机",
-            "需包膜/裹包"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "圆草捆打捆包膜一体机；打捆包膜一体机"
       }
     },
     {
@@ -4197,7 +4451,7 @@
       "type": "中标结果",
       "budget": "72.6 万元",
       "project_id": "GSXS-26-GSCYTGZ-102",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "id": "380cbc47342acbb9",
       "keywords": [
         "打捆机",
@@ -4213,46 +4467,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
-      }
-    },
-    {
-      "id": "e03738820b098b13",
-      "title": "伯利兹启动世界银行支持的农业机械设备采购招标 - 维度网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yZU1MY2dNblp1Z0dPQUNMMEVJaURCS1NXQjNPUS02cm40RU84cldMTVpveU9YRUdQSXJPdGN6UWptUmstdzd6N2VaQ21vdVQzR2hKYk4ydmw?oc=5",
-      "source": "Google 新闻",
-      "published": "2026-11-07",
-      "region": "",
-      "type": "招标公告",
-      "keywords": [
-        "农机设备采购"
-      ],
-      "summary": "【已核对正文/附件】新闻资讯链接，非招标公告，不适用机型匹配。",
-      "verification": {
-        "verified_at": "2026-12-29T12:53:21+08:00",
-        "page_ok": false,
-        "attachments_checked": 0,
-        "text_len": 0,
-        "equipment": [],
-        "our_related": [],
-        "requirements": {},
-        "matched_models": [],
-        "no_match_reason": "新闻资讯链接，非招标公告，不适用机型匹配",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数",
-            "新闻资讯链接，非招标公告，不适用机型匹配",
-            "正文/附件未能自动读取"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -4310,13 +4525,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "圆捆机；揉丝机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：圆捆机"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "圆捆机；揉丝机"
       }
     },
     {
@@ -4383,14 +4592,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "圆草捆打捆包膜一体机；打捆包膜一体机；打捆机；揉丝机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：圆草捆打捆包膜一体机、打捆包膜一体机、打捆机",
-            "需包膜/裹包"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "圆草捆打捆包膜一体机；打捆包膜一体机；打捆机；揉丝机"
       }
     },
     {
@@ -4401,7 +4603,7 @@
       "published": "2026-10-12",
       "region": "甘肃 甘南",
       "type": "招标公告",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。拖拉机；播种机；旋耕机；青贮打包机",
+      "summary": "【已核对正文/附件】拖拉机；播种机；旋耕机；青贮打包机",
       "deadline": "2026-10-16 16:40",
       "buyer": "碌曲县农业农村和科学技术局",
       "keywords": [
@@ -4426,13 +4628,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "拖拉机；播种机；旋耕机；青贮打包机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "拖拉机；播种机；旋耕机；青贮打包机"
       }
     },
     {
@@ -4505,19 +4701,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "拖拉机；旋耕机；自走式青饲料收获机；青贮机；青饲料收获机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：自走式青饲料收获机、青贮机、青饲料收获机",
-            "割幅≥2800mm（公司最大4500mm）",
-            "功率≥160kW（公司最高353kW）",
-            "国四排放",
-            "自走式"
-          ],
-          "unmatched_params": [
-            "首选机型未标注国四"
-          ]
-        }
+        "verified_summary": "拖拉机；旋耕机；自走式青饲料收获机；青贮机；青饲料收获机"
       }
     },
     {
@@ -4532,7 +4716,7 @@
         "青贮裹包",
         "青贮"
       ],
-      "summary": "【已核对正文/附件】公告中虽涉及相关 equipment，但未匹配到具体公司机型。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "verification": {
         "verified_at": "2026-12-29T11:45:14+08:00",
         "page_ok": true,
@@ -4545,16 +4729,7 @@
         },
         "matched_models": [],
         "no_match_reason": "公告中虽涉及相关 equipment，但未匹配到具体公司机型",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [
-            "需包膜/裹包"
-          ],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数",
-            "公告中虽涉及相关 equipment，但未匹配到具体公司机型"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -4613,13 +4788,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "打捆机；拖拉机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：打捆机"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "打捆机；拖拉机"
       }
     },
     {
@@ -4663,7 +4832,7 @@
       "published": "2026-09-01",
       "region": "内蒙古 锡林郭勒",
       "type": "招标公告",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。拖拉机；搂草机",
+      "summary": "【已核对正文/附件】拖拉机；搂草机",
       "budget": "125 万元",
       "project_id": "152526-GDZD-GK-20260001-1",
       "deadline": "2026-09-22 09:00",
@@ -4684,13 +4853,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "拖拉机；搂草机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "拖拉机；搂草机"
       }
     },
     {
@@ -4705,7 +4868,7 @@
         "青贮裹包",
         "青贮"
       ],
-      "summary": "【已核对正文/附件】公告中虽涉及相关 equipment，但未匹配到具体公司机型。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "verification": {
         "verified_at": "2026-12-29T11:45:55+08:00",
         "page_ok": true,
@@ -4718,16 +4881,7 @@
         },
         "matched_models": [],
         "no_match_reason": "公告中虽涉及相关 equipment，但未匹配到具体公司机型",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [
-            "需包膜/裹包"
-          ],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数",
-            "公告中虽涉及相关 equipment，但未匹配到具体公司机型"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -4741,7 +4895,7 @@
       "keywords": [
         "青贮"
       ],
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "verification": {
         "verified_at": "2026-12-29T11:45:56+08:00",
         "page_ok": true,
@@ -4752,13 +4906,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -4818,15 +4966,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "叉车",
-        "match_details": {
-          "matched_params": [
-            "需包膜/裹包"
-          ],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "叉车"
       }
     },
     {
@@ -4837,7 +4977,7 @@
       "published": "2026-08-15",
       "region": "新疆 和田",
       "type": "招标公告",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。青贮窖",
+      "summary": "【已核对正文/附件】青贮窖",
       "budget": "180.24 万元",
       "project_id": "YTCGD-CS-2026-067",
       "deadline": "2026-09-01 11:00",
@@ -4857,13 +4997,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "青贮窖",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "青贮窖"
       }
     },
     {
@@ -4923,13 +5057,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "粉碎机；输送机；青贮机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：青贮机"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "粉碎机；输送机；青贮机"
       }
     },
     {
@@ -4985,13 +5113,7 @@
           }
         ],
         "no_match_reason": "",
-        "verified_summary": "青贮饲料收获机",
-        "match_details": {
-          "matched_params": [
-            "设备类型：青贮饲料收获机"
-          ],
-          "unmatched_params": []
-        }
+        "verified_summary": "青贮饲料收获机"
       }
     },
     {
@@ -5006,7 +5128,7 @@
         "青贮裹包",
         "青贮"
       ],
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "verification": {
         "verified_at": "2026-12-29T11:45:58+08:00",
         "page_ok": true,
@@ -5017,13 +5139,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -5034,7 +5150,7 @@
       "published": "2026-07-17",
       "region": "西藏 日喀则",
       "type": "招标公告",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。割草机；搂草机；播种机",
+      "summary": "【已核对正文/附件】割草机；搂草机；播种机",
       "budget": "237.47 万元",
       "project_id": "GZFCG2026-34635",
       "deadline": "2026-08-06 10:10",
@@ -5056,13 +5172,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "割草机；搂草机；播种机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "割草机；搂草机；播种机"
       }
     },
     {
@@ -5073,7 +5183,7 @@
       "published": "2026-07-17",
       "region": "贵州 毕节",
       "type": "招标公告",
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。揉丝机；粉碎机",
+      "summary": "【已核对正文/附件】揉丝机；粉碎机",
       "budget": "196 万元",
       "deadline": "2026-07-23 18:00",
       "keywords": [
@@ -5093,13 +5203,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "揉丝机；粉碎机",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": "揉丝机；粉碎机"
       }
     },
     {
@@ -5114,7 +5218,7 @@
         "青贮裹包",
         "青贮"
       ],
-      "summary": "【已核对正文/附件】公告中虽涉及相关 equipment，但未匹配到具体公司机型。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "verification": {
         "verified_at": "2026-12-29T11:46:00+08:00",
         "page_ok": true,
@@ -5127,30 +5231,8 @@
         },
         "matched_models": [],
         "no_match_reason": "公告中虽涉及相关 equipment，但未匹配到具体公司机型",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [
-            "需包膜/裹包"
-          ],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数",
-            "公告中虽涉及相关 equipment，但未匹配到具体公司机型"
-          ]
-        }
+        "verified_summary": ""
       }
-    },
-    {
-      "id": "c46d1ad6f7e61f42",
-      "title": "精准对接 智联全球：2026潍坊农机国际采购盛会开启产业出海新篇章",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35b034a0eb4c78ab84881a72b3a080&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-06-26%2fdoc-inieucch0447315.shtml&c=5033867128289212436&mkt=en-us",
-      "source": "Bing",
-      "published": "2026-06-26",
-      "region": "",
-      "type": "招标公告",
-      "keywords": [
-        "农机设备采购"
-      ],
-      "summary": "盛夏六月，鸢都潮涌。6月26日，一场聚焦全球农机产业目光的盛会——2026潍坊农业机械国际精准采购对接活动，在潍坊鲁台会展中心拉开帷幕。本次活动由商务部外贸发展事务局与潍坊市人民政府共同主办，潍坊市商务局、潍城区人民政府联合承办，旨在搭建 ..."
     },
     {
       "id": "e6120f01ade1f2a4",
@@ -5163,7 +5245,7 @@
       "keywords": [
         "青贮"
       ],
-      "summary": "【已核对正文/附件】公告中虽涉及相关 equipment，但未匹配到具体公司机型。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "verification": {
         "verified_at": "2026-12-29T11:46:00+08:00",
         "page_ok": true,
@@ -5176,16 +5258,7 @@
         },
         "matched_models": [],
         "no_match_reason": "公告中虽涉及相关 equipment，但未匹配到具体公司机型",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [
-            "需包膜/裹包"
-          ],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数",
-            "公告中虽涉及相关 equipment，但未匹配到具体公司机型"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -5199,7 +5272,7 @@
       "keywords": [
         "秸秆综合利用"
       ],
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "verification": {
         "verified_at": "2026-12-29T11:46:01+08:00",
         "page_ok": true,
@@ -5210,13 +5283,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -5230,7 +5297,7 @@
       "keywords": [
         "饲草牧草机械"
       ],
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "verification": {
         "verified_at": "2026-12-29T11:46:03+08:00",
         "page_ok": true,
@@ -5241,13 +5308,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -5261,7 +5322,7 @@
       "keywords": [
         "秸秆综合利用"
       ],
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "verification": {
         "verified_at": "2026-12-29T11:46:04+08:00",
         "page_ok": true,
@@ -5272,13 +5333,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     },
     {
@@ -5292,7 +5347,7 @@
       "keywords": [
         "秸秆综合利用"
       ],
-      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数。",
+      "summary": "【已核对正文/附件】未见青贮收获/打捆包膜类设备参数",
       "verification": {
         "verified_at": "2026-12-29T11:46:04+08:00",
         "page_ok": true,
@@ -5303,13 +5358,7 @@
         "requirements": {},
         "matched_models": [],
         "no_match_reason": "已核对公告正文及附件，未见青贮收获/打捆包膜类设备参数",
-        "verified_summary": "",
-        "match_details": {
-          "matched_params": [],
-          "unmatched_params": [
-            "未见青贮收获/打捆包膜类设备参数"
-          ]
-        }
+        "verified_summary": ""
       }
     }
   ]
